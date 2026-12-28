@@ -16,7 +16,7 @@ Roda no seu computador:
 - Burst, Take surpresa, Trocar, Tapa-buraco, Cobrir, Mini-diretor, Início · Meio · Fim
 - Flash, Glow, Bounce, Glitch, Flicker, Dupla exposição, Speed ramp
 - Correção de cor, Grading, Enquadrar
-- Transições da biblioteca: 7 vídeos e 24 sons
+- Transições com os seus vídeos e sons
 - Tratar fala + música
 - Transcrição de fala local, se você instalar o módulo opcional
 

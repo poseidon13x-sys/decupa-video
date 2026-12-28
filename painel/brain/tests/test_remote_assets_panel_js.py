@@ -25,7 +25,12 @@ PONTE_JS = ROOT / "extension-vibe" / "js" / "v4" / "ponte.js"
 AJUSTES_JS = ROOT / "extension-vibe" / "js" / "v4" / "ajustes.js"
 INDEX4 = ROOT / "extension-vibe" / "index4.html"
 ALLOWLIST = ROOT / "release" / "package-allowlist.json"
-CATALOGO_TRANSICOES = ROOT / "transicoes" / "catalogo_transicoes.json"
+CATALOGO_TRANSICOES = {
+    "overlays": [{"id": "v", "file": "lib/overlays/v.mp4", "thumb": "thumbs/v.jpg", "dur": 0.5, "w": 320, "h": 180,
+                  "tags": ["luz"], "licenca": "propria"}],
+    "sfx": [{"id": "s", "file": "lib/sfx/s.wav", "dur": 0.5, "categoria": "whoosh", "grupo": "transicao",
+             "attack": 0.1, "desc": "s", "licenca": "propria"}],
+}
 
 
 def _harness(
@@ -35,7 +40,7 @@ def _harness(
 ) -> str:
     conteudo = "null" if progresso_json is None else json.dumps(progresso_json)
     venv = "null" if venv_py is None else json.dumps(venv_py)
-    catalogo_real = json.dumps(CATALOGO_TRANSICOES.as_posix())
+    catalogo = json.dumps(json.dumps(CATALOGO_TRANSICOES))
     biblioteca = "true" if biblioteca_transicoes else "false"
     return (
         r"""
@@ -88,16 +93,11 @@ const VENV_PY = """
         + venv
         + r""";
 
-// Biblioteca de Transições FINGIDA no disco (26/08). Os .mp4/.wav não moram
-// no repositório (.gitignore: "transicoes/lib/" -- mídia audiovisual instalada
-// à parte), mas o CATÁLOGO mora. Então o disco de mentira é materializado a
-// partir dele: cada file/thumb que o catálogo declara vira um caminho que
-// existe, exatamente como numa instalação de verdade. Assim o estado
-// "instalada" continua nascendo do validador REAL (portas.js::
-// catalogoTransicoesLocal, carregado abaixo neste mesmo contexto) em vez de
-// um atalho do teste -- e sem depender dos megabytes que ficam fora do git.
-const CATALOGO_REAL = """
-        + catalogo_real
+// Biblioteca de Transições fingida no disco: cada file/thumb do catálogo de
+// exemplo vira um caminho que existe. O estado "instalada" continua nascendo
+// do validador real (portas.js::catalogoTransicoesLocal).
+const CATALOGO_EXEMPLO = """
+        + catalogo
         + r""";
 const BIBLIOTECA_TRANSICOES = """
         + biblioteca
@@ -105,7 +105,7 @@ const BIBLIOTECA_TRANSICOES = """
 const CATALOGO_VIRTUAL = PROJECT + "/transicoes/catalogo_transicoes.json";
 const NO_DISCO = {};
 if (BIBLIOTECA_TRANSICOES) {
-  const bruto = fs.readFileSync(CATALOGO_REAL, "utf8").replace(/^\uFEFF/, "");
+  const bruto = CATALOGO_EXEMPLO;
   const dados = JSON.parse(bruto);
   const dir = CATALOGO_VIRTUAL.replace(/\/[^\/]*$/, "");
   NO_DISCO[CATALOGO_VIRTUAL] = bruto;

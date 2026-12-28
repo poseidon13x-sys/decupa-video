@@ -109,7 +109,9 @@ A conversa com o próprio agente segue o plano que você já tem com ele. O que 
 | Régua de solavanco | Funciona na skill. **Ainda não chegou ao painel** ([entenda](docs/como-funciona.md#skill-e-painel-não-são-iguais)) |
 | Painel no Premiere 2026, Windows | Testado: Produzir, Takes, Livre, Transições e Grading |
 | Painel no Mac | O código existe, mas falta alguém testar |
-| Fala, narração e transição por IA | Precisam da sua chave. Ainda pouco testadas nesta versão aberta |
+| Transições | Você traz os vídeos e sons. O projeto não inclui nenhum ([como montar](painel/transicoes/LEIA-ME.md)) |
+| Fala, narração e transição por IA | Ainda não testadas nesta versão aberta. Narração e transição precisam da sua chave |
+| Speed ramp | Precisa do plugin auxiliar. Ainda não testado nesta versão aberta |
 
 ## A história
 

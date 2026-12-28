@@ -144,6 +144,15 @@ Baixa vários GB. **Esta instalação ainda não foi testada**: avise a pessoa. 
 - Windows: `py -3.12 -m venv .venv-narrativa` e depois `.\.venv-narrativa\Scripts\python.exe -m pip install -r brain\requirements-narrativa.txt`
 - Mac: `python3.12 -m venv .venv-narrativa` e depois `.venv-narrativa/bin/python -m pip install -r brain/requirements-narrativa.txt`
 
+### Biblioteca de transições
+
+O projeto não traz vídeos nem sons. Se a pessoa tiver os dela, copie para `RAIZ/painel/transicoes/lib/overlays` e `lib/sfx` e, dentro de `RAIZ/painel`, rode:
+
+- Windows: `.\.venv\Scripts\python.exe transicoes\montar_catalogo.py`
+- Mac: `.venv/bin/python transicoes/montar_catalogo.py`
+
+Pergunte se ela tem direito de usar esses arquivos. Feche e abra o painel no fim.
+
 ### Recursos de IA
 
 A pessoa cola a própria chave no painel, em **Configurações (engrenagem) > Chaves de IA**. Ela fica só no computador dela, em `painel/.env`.

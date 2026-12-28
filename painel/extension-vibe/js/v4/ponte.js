@@ -3075,12 +3075,12 @@
     return opts;
   }
 
-  // A Narrativa é instalada à parte, seguindo o INSTALAR.md. O painel não baixa
+  // Narrativa e transições entram à parte, seguindo o INSTALAR.md. O painel não baixa
   // nada: só explica onde está o passo a passo.
-  function buscarComponentesRemotos() {
+  function buscarComponentesRemotos(id) {
     if (!isCEP) { return Promise.resolve({ ok: true, dev: true }); }
     var erro = new Error("instalação manual");
-    erro.orientacao = "Siga «Transcrição de fala» no INSTALAR.md do DECUPA.VIDEO " +
+    erro.orientacao = "Siga «" + (id === "proprietary-transitions" ? "Biblioteca de transições" : "Transcrição de fala") + "» no INSTALAR.md do DECUPA.VIDEO " +
       "(ou peça ao seu agente de IA). A pasta em uso é: " + cfg.PROJECT;
     return Promise.reject(erro);
   }

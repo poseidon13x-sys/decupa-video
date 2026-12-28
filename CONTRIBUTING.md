@@ -28,7 +28,7 @@ Forks com outro rumo também são bem-vindos, desde que mantenham a licença.
 | Testar a instalação e o painel no Mac | Não precisa programar |
 | Levar a régua de solavanco da skill para o painel | Médio |
 | Calibrar a nota para outros tipos de vídeo | Médio, com material seu |
-| Mais overlays e sons com licença livre | Pequeno |
+| Um pacote inicial de overlays e sons com licença livre | Pequeno |
 | Cravar os cortes do Diretor na batida, como opção | Pequeno |
 
 ## Onde fica cada coisa
@@ -39,7 +39,7 @@ Forks com outro rumo também são bem-vindos, desde que mantenham a licença.
 | `painel/extension-vibe/` | O painel: telas e botões |
 | `painel/jsx/` | O que mexe na timeline do Premiere |
 | `painel/brain/` | O motor em Python: decupagem, batida, montagem |
-| `painel/transicoes/` | Overlays e sons |
+| `painel/transicoes/` | Montador da biblioteca de transições de cada pessoa |
 | `painel/helper-uxp/` | Plugin auxiliar do speed ramp |
 | `testes/` | Prova de que a medida não muda com frame rate e resolução |
 

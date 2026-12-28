@@ -11,3 +11,6 @@ _decupa_of/
 .pytest_cache/
 .visao_cache/
 !.env.exemplo
+painel/transicoes/lib/
+painel/transicoes/thumbs/
+painel/transicoes/catalogo_transicoes.json

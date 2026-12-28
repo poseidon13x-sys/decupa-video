@@ -1,166 +1,79 @@
-"""Contrato comercial da biblioteca instalada de Transições."""
+"""Transições: o projeto não traz mídia; cada pessoa monta a própria biblioteca."""
 
 from __future__ import annotations
 
 import json
-import re
-import hashlib
 import shutil
-from pathlib import Path, PurePosixPath
+import subprocess
+import sys
+from pathlib import Path
 
 import pytest
-
 
 RAIZ = Path(__file__).resolve().parents[2]
 PORTAS_JS = RAIZ / "extension-vibe" / "js" / "v4" / "portas.js"
 TRANSICOES = RAIZ / "transicoes"
-CATALOGO = TRANSICOES / "catalogo_transicoes.json"
+sys.path.insert(0, str(TRANSICOES))
+import montar_catalogo as M  # noqa: E402
 
-QUANTIDADES = {"overlays": 7, "thumbs": 7, "sfx": 24}
-MARCAS_PROIBIDAS = ("artgrid", "vibe", "decupa.ai")
-
-def _catalogo() -> dict:
-    return json.loads(CATALOGO.read_text(encoding="utf-8-sig"))
+precisa_ffmpeg = pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg ausente")
 
 
-def _relativo_seguro(valor: str) -> bool:
-    caminho = PurePosixPath(valor)
-    return (
-        isinstance(valor, str)
-        and bool(valor)
-        and "\\" not in valor
-        and not valor.startswith("/")
-        and not re.match(r"^[A-Za-z]:[/\\]", valor)
-        and ".." not in caminho.parts
-        and not caminho.is_absolute()
-    )
+def _gerar(destino: Path, *args: str) -> None:
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *args, str(destino)], check=True)
 
 
-@pytest.fixture(scope="module")
-def biblioteca_no_disco(tmp_path_factory: pytest.TempPathFactory) -> Path:
-    """A raiz da biblioteca de Transições que as conferências de disco leem.
+def _video(destino: Path) -> None:
+    _gerar(destino, "-f", "lavfi", "-i", "testsrc=s=320x180:d=0.5", "-pix_fmt", "yuv420p")
 
-    A mídia pesada mora em `transicoes/lib` e fica FORA do repositório por
-    desenho (.gitignore, linha "transicoes/lib/": "biblioteca audiovisual e
-    instalada separadamente; catalogo/thumbs ficam no git"). Ela chega na
-    máquina do editor como componente remoto, pelo instalador. Num checkout
-    limpo esses arquivos simplesmente não existem — e as conferências abaixo
-    passariam a acusar ausência de megabytes em vez de defeito de contrato,
-    que é o que elas existem para vigiar.
 
-    Então: se a biblioteca real está instalada, é ela que responde (a
-    vigilância continua caindo sobre os bytes de verdade). Se não está, o
-    disco é FINGIDO — o que o repositório versiona (o catálogo e as 77
-    miniaturas) é copiado como está, e só a mídia ausente é materializada,
-    vazia, a partir do próprio catálogo. O que se vigia segue igual: catálogo
-    íntegro, caminhos portáteis, uma referência por arquivo, nada de mídia
-    sobrando e nenhuma identidade de terceiro.
-    """
-    if (TRANSICOES / "lib").is_dir():
-        return TRANSICOES
-
-    raiz = tmp_path_factory.mktemp("transicoes-fingida")
-    for caminho in TRANSICOES.rglob("*"):
-        if caminho.is_file():
-            destino = raiz / caminho.relative_to(TRANSICOES)
-            destino.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(caminho, destino)
-
-    catalogo = _catalogo()
-    for item in [*catalogo.get("overlays", []), *catalogo.get("sfx", [])]:
-        relativo = item.get("file")
-        # Caminho torto não é materializado: quem denuncia isso é o teste
-        # (_relativo_seguro), não a fixture escrevendo fora do diretório
-        # temporário porque o catálogo mandou.
-        if not isinstance(relativo, str) or not _relativo_seguro(relativo):
-            continue
-        destino = raiz / PurePosixPath(relativo)
-        destino.parent.mkdir(parents=True, exist_ok=True)
-        if not destino.exists():
-            destino.write_bytes(b"")
-    return raiz
+def _som(destino: Path) -> None:
+    # silêncio de 0,2 s e depois um tom: o ponto forte precisa cair depois de 0,2 s
+    _gerar(destino, "-f", "lavfi", "-i", "sine=f=440:d=0.3", "-af", "adelay=200")
 
 
 def test_catalogo_de_transicoes_vem_da_raiz_configurada():
     codigo = PORTAS_JS.read_text(encoding="utf-8")
-
     assert 'cfg.PROJECT + "/transicoes/catalogo_transicoes.json"' in codigo
     assert "C:/Users/" not in codigo
 
 
-def test_biblioteca_instalada_tem_a_selecao_proprietaria_exata(biblioteca_no_disco: Path):
-    catalogo = _catalogo()
-
-    assert set(catalogo) == {"overlays", "sfx"}
-    assert len(catalogo["overlays"]) == QUANTIDADES["overlays"]
-    assert len(catalogo["sfx"]) == QUANTIDADES["sfx"]
-    assert len(list((biblioteca_no_disco / "lib" / "overlays").glob("*.mp4"))) == QUANTIDADES["overlays"]
-    assert len(list((biblioteca_no_disco / "thumbs").glob("*.jpg"))) == QUANTIDADES["thumbs"]
-    assert len(list((biblioteca_no_disco / "lib" / "sfx").glob("*.wav"))) == QUANTIDADES["sfx"]
+def test_repositorio_nao_versiona_midia_de_transicao():
+    if not (RAIZ.parent / ".git").exists() or not shutil.which("git"):
+        pytest.skip("fora de um clone do Git")
+    r = subprocess.run(["git", "ls-files", "painel/transicoes"], cwd=RAIZ.parent, capture_output=True, text=True)
+    assert set(r.stdout.split()) == {"painel/transicoes/LEIA-ME.md", "painel/transicoes/montar_catalogo.py"}
 
 
-def test_catalogo_proprietario_tem_campos_paths_e_arquivos_validos(biblioteca_no_disco: Path):
-    catalogo = _catalogo()
-    ids: set[str] = set()
-    referencias: set[str] = set()
+@precisa_ffmpeg
+def test_monta_catalogo_com_acento_subpasta_e_nome_repetido(tmp_path: Path):
+    _video(tmp_path / "lib/overlays/luz/Clarão 1.mp4")
+    _video(tmp_path / "lib/overlays/solto.mp4")
+    _som(tmp_path / "lib/sfx/impacto grave.wav")
+    _som(tmp_path / "lib/sfx/solto.wav")
+    (tmp_path / "lib/sfx/quebrado.wav").write_bytes(b"nada")
 
-    for item in catalogo["overlays"]:
-        assert {"id", "file", "thumb", "dur", "tags", "w", "h", "licenca"} <= set(item)
-        assert item["licenca"] == "propria"
-        assert item["id"].casefold() not in ids
-        ids.add(item["id"].casefold())
-        for campo, prefixo, extensao in (
-            ("file", "lib/overlays/", ".mp4"),
-            ("thumb", "thumbs/", ".jpg"),
-        ):
-            relativo = item[campo]
-            assert _relativo_seguro(relativo)
-            assert relativo.startswith(prefixo) and relativo.endswith(extensao)
-            assert relativo not in referencias
-            referencias.add(relativo)
-            assert (biblioteca_no_disco / PurePosixPath(relativo)).is_file()
+    M.montar(tmp_path)
+    cat = json.loads((tmp_path / "catalogo_transicoes.json").read_text(encoding="utf-8"))
 
-    for item in catalogo["sfx"]:
-        assert {"id", "file", "dur", "categoria", "grupo", "attack", "desc", "licenca"} <= set(item)
-        assert item["licenca"] == "propria"
-        assert item["grupo"] == "transicao"
-        assert item["categoria"] in {"whoosh", "impacto", "click", "riser"}
-        assert item["id"].casefold() not in ids
-        ids.add(item["id"].casefold())
-        relativo = item["file"]
-        assert _relativo_seguro(relativo)
-        assert relativo.startswith("lib/sfx/") and relativo.endswith(".wav")
-        assert relativo not in referencias
-        referencias.add(relativo)
-        assert (biblioteca_no_disco / PurePosixPath(relativo)).is_file()
-
-    assert len(referencias) == sum(QUANTIDADES.values())
+    assert {o["id"]: o["tags"] for o in cat["overlays"]} == {"Clarão 1": ["luz"], "solto": ["abstrato"]}
+    assert [s["id"] for s in cat["sfx"]] == ["impacto grave", "solto_2"]
+    assert cat["sfx"][0]["categoria"] == "impacto"
+    assert 0.2 <= cat["sfx"][0]["attack"] <= 0.5
+    for item in [*cat["overlays"], *cat["sfx"]]:
+        for campo in ("file", "thumb"):
+            if campo in item:
+                assert not Path(item[campo]).is_absolute() and (tmp_path / item[campo]).is_file()
+        # os campos que o painel exige em validarCatalogoProprietario
+        assert item["dur"] > 0 and item["licenca"] == "propria"
+    assert all(o["w"] == 320 and o["h"] == 180 for o in cat["overlays"])
 
 
-
-
-
-
-def test_nao_ha_midia_extra_ou_identidade_terceira_na_biblioteca_ativa(
-    biblioteca_no_disco: Path,
-):
-    catalogo = _catalogo()
-    texto = json.dumps(catalogo, ensure_ascii=False).casefold()
-    assert all(marca not in texto for marca in MARCAS_PROIBIDAS)
-
-    arquivos = {
-        relativo
-        for relativo in (
-            caminho.relative_to(biblioteca_no_disco).as_posix()
-            for caminho in biblioteca_no_disco.rglob("*")
-            if caminho.is_file()
-        )
-        if relativo != CATALOGO.name
-    }
-    referenciados = {
-        valor
-        for item in [*catalogo["overlays"], *catalogo["sfx"]]
-        for valor in (item.get("file"), item.get("thumb"))
-        if valor
-    }
-    assert arquivos == referenciados
+@precisa_ffmpeg
+def test_sem_som_explica_o_que_falta_e_nao_grava(tmp_path: Path):
+    _video(tmp_path / "lib/overlays/a.mp4")
+    with pytest.raises(SystemExit) as e:
+        M.montar(tmp_path)
+    assert "1 vídeo(s) e 0 som(ns)" in str(e.value)
+    assert not (tmp_path / "catalogo_transicoes.json").exists()

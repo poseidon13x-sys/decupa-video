@@ -80,16 +80,16 @@ Cada miniatura é um take, com pilha e duração.
 | Speed ramp | Acelera a entrada ou a saída. Precisa do plugin auxiliar |
 | Flash, Glow, Bounce, Glitch, Flicker | Efeitos curtos, feitos com recursos do próprio Premiere |
 | Dupla exposição | Outro take por cima, no modo clarear |
-| Transições | Overlay e som juntos, centrados no corte |
+| Transições | Overlay e som juntos, centrados no corte. Você traz os arquivos |
 | Transição IA | Gera um vídeo que liga dois takes. Usa a sua chave |
 | Narração | Escreve, gera a voz e coloca no cursor. Usa a sua chave |
 | Tratar fala + música | Limpa a voz e abaixa a música quando alguém fala |
 
 ### Transições
 
-<p align="center"><img src="img/transicoes.png" alt="Biblioteca de transições com vídeo e som" width="60%"></p>
+O projeto não traz vídeos nem sons de transição. Ponha os seus na pasta `painel/transicoes`, rode o montador uma vez e a biblioteca aparece no painel, com miniaturas e filtros. O [guia da pasta](../painel/transicoes/LEIA-ME.md) mostra os quatro passos, ou peça ao seu agente: "monta a biblioteca de transições com os arquivos desta pasta".
 
-Selecione os clipes dos dois lados do corte, abra o lápis de **Transições**, escolha o vídeo e o som e aplique. O próximo clique no cartão repete o mesmo par.
+Com a biblioteca pronta, selecione os clipes dos dois lados do corte, abra o lápis de **Transições**, escolha o vídeo e o som e aplique. O próximo clique no cartão repete o mesmo par.
 
 ## O Diretor
 

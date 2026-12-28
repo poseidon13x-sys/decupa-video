@@ -854,13 +854,14 @@
         vz.innerHTML = "<b>O catálogo de transições do DECUPA.VIDEO está com problema.</b><br>" +
           "O catálogo instalado tem caminho ou licença inválida: " + htmlSeguro(cat.erro) +
           '<span class="pt-path">' + htmlSeguro(cat.caminho) + "</span>" +
-          "Baixe de novo a pasta «transicoes» do DECUPA.VIDEO.";
+          "Monte a biblioteca de novo com o montar_catalogo.py da pasta «transicoes».";
       } else {
-        vz.innerHTML = "<b>Não achei a biblioteca de transições do DECUPA.VIDEO.</b><br>" +
-          "Procurei o catálogo instalado aqui:" +
+        vz.innerHTML = "<b>Sua biblioteca de transições está vazia.</b><br>" +
+          "Ponha seus vídeos em «lib/overlays» e seus sons em «lib/sfx», dentro da pasta «transicoes», e rode o montar_catalogo.py. " +
+          "Se preferir, peça ao seu agente: «monta a biblioteca de transições». O painel procura aqui:" +
           '<span class="pt-path">' + htmlSeguro(cat.caminho) + "</span>" +
-          (cat.erro ? "O arquivo existe mas não consegui ler (" + htmlSeguro(cat.erro) + ").<br>" : "") +
-          "Baixe de novo a pasta «transicoes» do DECUPA.VIDEO.";
+          (cat.erro ? "O arquivo existe mas não consegui usar (" + htmlSeguro(cat.erro) + ").<br>" : "") +
+          "Depois, feche e abra o painel.";
       }
       wrap.appendChild(vz);
       return;
