@@ -1,0 +1,30 @@
+# Publica a página com os vídeos. Os vídeos vêm da Release, para não pesar no download do projeto.
+name: Página dos vídeos
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trazer os vídeos da Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download videos-1 --repo "$GITHUB_REPOSITORY" --pattern "*.mp4" --dir site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: pagina
+        uses: actions/deploy-pages@v4

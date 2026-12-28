@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DECUPA.VIDEO: vídeos e guia rápido</title>
+<meta name="description" content="Decupagem pelo movimento da câmera, sem gastar token, e uma central de ferramentas dentro do Premiere. Gratuito e aberto.">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.ttf);font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{font:400 18px/1.55 Archivo,system-ui,sans-serif;background:#0c0b0d;color:#f4efe9}
+main,header,footer{max-width:1080px;margin:auto;padding:0 24px}
+header{padding-top:40px;padding-bottom:56px}
+.logo{font-weight:800;font-stretch:125%;font-size:22px}.logo b{color:#ff7a3c}
+.logo::before{content:"";display:inline-block;width:.2em;height:.95em;background:#ffb37a;transform:skewX(-10deg);margin-right:.4em;vertical-align:-.12em}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.02;font-stretch:112%;font-weight:750;letter-spacing:-.015em;margin:52px 0 20px;max-width:13ch;text-wrap:balance}
+header p{font-size:21px;color:#d9cfc6;max-width:58ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+a{color:#ffb37a}a:focus-visible,video:focus-visible{outline:3px solid #5fe8c8;outline-offset:3px}
+.bt{background:#ff7a3c;color:#1d0d05;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:8px}
+.bt.s{background:none;color:#f4efe9;border:1px solid #5a5055}
+section{padding:44px 0;border-top:1px solid #2f2a2d}
+h2{font-size:clamp(26px,4vw,36px);font-weight:750;font-stretch:112%;line-height:1.15;margin-bottom:8px}
+section p{color:#c9beb5;max-width:64ch;margin-bottom:22px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px}
+.d{font-size:16px;margin:14px 0 0}
+footer{padding-top:36px;padding-bottom:60px;color:#c9beb5;border-top:1px solid #2f2a2d;font-size:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DECUPA<b>.VIDEO</b></div>
+<h1>Decupa pelo movimento da câmera.</h1>
+<p>No seu computador, sem gastar token. E uma central de ferramentas dentro do Premiere. Beta gratuita, com o código aberto.</p>
+<div class="acoes"><a class="bt" href="https://github.com/poseidon13x-sys/decupa-video#instalar">Baixar e instalar</a><a class="bt s" href="https://github.com/poseidon13x-sys/decupa-video">Ver o projeto</a></div>
+</header>
+<main>
+<section id="decupagem">
+<h2>Como a decupagem funciona</h2>
+<p>O que o programa enxerga no seu bruto, como ele separa os takes e por que isso não gasta token.</p>
+<video controls preload="none" poster="01-como-a-decupagem-funciona.jpg"><source src="01-como-a-decupagem-funciona.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="01-como-a-decupagem-funciona.vtt"></video>
+<p class="d"><a href="https://github.com/poseidon13x-sys/decupa-video/blob/main/docs/como-funciona.md">Ler o guia da decupagem</a></p>
+</section>
+<section id="painel">
+<h2>O painel, aba por aba</h2>
+<p>Produzir prepara, Takes organiza e Livre põe 27 ferramentas na sua timeline.</p>
+<video controls preload="none" poster="02-o-painel-aba-por-aba.jpg"><source src="02-o-painel-aba-por-aba.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="02-o-painel-aba-por-aba.vtt"></video>
+<p class="d"><a href="https://github.com/poseidon13x-sys/decupa-video/blob/main/docs/painel.md">Ler o guia do painel</a></p>
+</section>
+<section id="instalar">
+<h2>Instalar e usar</h2>
+<p>Quem instala é o seu agente de IA. Você baixa a pasta e pede.</p>
+<video controls preload="none" poster="03-instalar-e-usar.jpg"><source src="03-instalar-e-usar.mp4" type="video/mp4"><track kind="captions" srclang="pt-BR" label="Português" src="03-instalar-e-usar.vtt"></video>
+<p class="d"><a href="https://github.com/poseidon13x-sys/decupa-video/blob/main/INSTALAR.md">Ler o guia de instalação</a></p>
+</section>
+</main>
+<footer>As imagens usam um evento demo criado em 3D. A narração é uma voz sintética, gerada no computador. Adobe e Premiere são marcas da Adobe, sem ligação com este projeto.</footer>
+</body>
+</html>
