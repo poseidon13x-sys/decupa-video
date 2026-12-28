@@ -22,7 +22,7 @@ jobs:
       - name: Trazer os vídeos da Release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download videos-1 --repo "$GITHUB_REPOSITORY" --pattern "*.mp4" --dir site
+        run: gh release download videos-2 --repo "$GITHUB_REPOSITORY" --pattern "*.mp4" --dir site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
