@@ -1,0 +1,9 @@
+{
+  "versao": 1,
+  "preset": "musical",
+  "resumo": { "bons": 1, "descartados": 1, "arquivos": 1, "sem_proxy": ["A.mov"] },
+  "segmentos": [
+    { "clipe_id": 0, "source_original": "C:/mid/A.mov", "shot_id": 0, "in": 1.0, "out": 3.0, "motion_type": "pan_right", "framing": "medio", "confidence": 0.8, "veredito": "bom", "motivo": "ok" },
+    { "clipe_id": 0, "source_original": "C:/mid/A.mov", "shot_id": 0, "in": 5.0, "out": 6.0, "motion_type": "static", "framing": "medio", "confidence": 0.9, "veredito": "ruim", "motivo": "static" }
+  ]
+}

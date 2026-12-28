@@ -1,0 +1,521 @@
+{
+ "sequencia": {
+  "w": 3840,
+  "h": 2160,
+  "fps": 59.94
+ },
+ "originais": {
+  "A001": "G:/bench ficticio/A001.MP4",
+  "A002": "G:/bench ficticio/A002.MP4"
+ },
+ "resolucoes": {
+  "G:/bench ficticio/A001.MP4": [
+   3840,
+   2160
+  ],
+  "G:/bench ficticio/A002.MP4": [
+   3840,
+   2160
+  ]
+ },
+ "orientacoes": {},
+ "midias": {
+  "A001": "video",
+  "A002": "video"
+ },
+ "audios": {},
+ "takes": [
+  {
+   "src": "A001",
+   "in": 1.0,
+   "out": 6.0,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "Então eu acho que o evento foi é muito bom né",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "A001",
+   "com_audio": true,
+   "preview_in": 1.0,
+   "preview_out": 6.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "Então",
+     "start": 1.05,
+     "end": 1.35,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "marcador"
+    },
+    {
+     "word": "eu",
+     "start": 1.47,
+     "end": 1.77,
+     "score": 0.9
+    },
+    {
+     "word": "acho",
+     "start": 1.89,
+     "end": 2.19,
+     "score": 0.9
+    },
+    {
+     "word": "que",
+     "start": 2.31,
+     "end": 2.61,
+     "score": 0.9
+    },
+    {
+     "word": "o",
+     "start": 2.73,
+     "end": 3.03,
+     "score": 0.9
+    },
+    {
+     "word": "evento",
+     "start": 3.15,
+     "end": 3.45,
+     "score": 0.9
+    },
+    {
+     "word": "foi",
+     "start": 3.57,
+     "end": 3.87,
+     "score": 0.9
+    },
+    {
+     "word": "é",
+     "start": 3.99,
+     "end": 4.29,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "hesitacao"
+    },
+    {
+     "word": "muito",
+     "start": 4.41,
+     "end": 4.71,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "repeticao"
+    },
+    {
+     "word": "bom",
+     "start": 4.83,
+     "end": 5.13,
+     "score": 0.9
+    },
+    {
+     "word": "né",
+     "start": 5.25,
+     "end": 5.55,
+     "score": 0.9,
+     "marcador": true,
+     "vicio_tipo": "marcador"
+    }
+   ],
+   "score": 0.8
+  },
+  {
+   "src": "A001",
+   "in": 7.0,
+   "out": 11.0,
+   "pilha": "variacao",
+   "grupo": 0,
+   "texto": "A gente fo a gente foi muito bem recebido",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "A001",
+   "com_audio": true,
+   "preview_in": 7.0,
+   "preview_out": 11.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "A",
+     "start": 7.05,
+     "end": 7.35,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "gente",
+     "start": 7.47,
+     "end": 7.77,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "fo",
+     "start": 7.89,
+     "end": 8.19,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "a",
+     "start": 8.31,
+     "end": 8.61,
+     "score": 0.9
+    },
+    {
+     "word": "gente",
+     "start": 8.73,
+     "end": 9.03,
+     "score": 0.9
+    },
+    {
+     "word": "foi",
+     "start": 9.15,
+     "end": 9.45,
+     "score": 0.9
+    },
+    {
+     "word": "muito",
+     "start": 9.57,
+     "end": 9.87,
+     "score": 0.9
+    },
+    {
+     "word": "bem",
+     "start": 9.99,
+     "end": 10.29,
+     "score": 0.9
+    },
+    {
+     "word": "recebido",
+     "start": 10.41,
+     "end": 10.71,
+     "score": 0.9
+    }
+   ],
+   "variante": {
+    "grupo": 0,
+    "rank": 2,
+    "escolhida": false
+   },
+   "motivo_pilha": "variacao",
+   "score": 0.3
+  },
+  {
+   "src": "A001",
+   "in": 12.0,
+   "out": 16.0,
+   "pilha": "ouro",
+   "grupo": 0,
+   "texto": "A gente foi muito bem recebido aqui",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "A001",
+   "com_audio": true,
+   "preview_in": 12.0,
+   "preview_out": 16.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "A",
+     "start": 12.05,
+     "end": 12.35,
+     "score": 0.9
+    },
+    {
+     "word": "gente",
+     "start": 12.47,
+     "end": 12.77,
+     "score": 0.9
+    },
+    {
+     "word": "foi",
+     "start": 12.89,
+     "end": 13.19,
+     "score": 0.9
+    },
+    {
+     "word": "muito",
+     "start": 13.31,
+     "end": 13.61,
+     "score": 0.9
+    },
+    {
+     "word": "bem",
+     "start": 13.73,
+     "end": 14.03,
+     "score": 0.9
+    },
+    {
+     "word": "recebido",
+     "start": 14.15,
+     "end": 14.45,
+     "score": 0.9
+    },
+    {
+     "word": "aqui",
+     "start": 14.57,
+     "end": 14.87,
+     "score": 0.9
+    }
+   ],
+   "variante": {
+    "grupo": 0,
+    "rank": 1,
+    "escolhida": true
+   },
+   "motivo_pilha": "vencedora",
+   "score": 0.9
+  },
+  {
+   "src": "A002",
+   "in": 0.5,
+   "out": 5.5,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "O espaço é lindo lindo e a comida também",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_01",
+   "audio_id": "A002",
+   "com_audio": true,
+   "preview_in": 0.5,
+   "preview_out": 5.5,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "O",
+     "start": 0.55,
+     "end": 0.85,
+     "score": 0.9
+    },
+    {
+     "word": "espaço",
+     "start": 0.97,
+     "end": 1.27,
+     "score": 0.9
+    },
+    {
+     "word": "é",
+     "start": 1.39,
+     "end": 1.69,
+     "score": 0.9
+    },
+    {
+     "word": "lindo",
+     "start": 1.81,
+     "end": 2.11,
+     "score": 0.9
+    },
+    {
+     "word": "lindo",
+     "start": 2.23,
+     "end": 2.53,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "repeticao"
+    },
+    {
+     "word": "e",
+     "start": 2.65,
+     "end": 2.95,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 3.07,
+     "end": 3.37,
+     "score": 0.9
+    },
+    {
+     "word": "comida",
+     "start": 3.49,
+     "end": 3.79,
+     "score": 0.9
+    },
+    {
+     "word": "também",
+     "start": 3.91,
+     "end": 4.21,
+     "score": 0.9
+    }
+   ],
+   "score": 0.7
+  },
+  {
+   "src": "A002",
+   "in": 6.0,
+   "out": 14.0,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "éé eu trabalho com a logística eu trabalho com logística há dez anos",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_01",
+   "audio_id": "A002",
+   "com_audio": true,
+   "preview_in": 6.0,
+   "preview_out": 14.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "éé",
+     "start": 6.0,
+     "end": 6.25,
+     "score": 0.5,
+     "vicio": true,
+     "vicio_tipo": "hesitacao"
+    },
+    {
+     "word": "eu",
+     "start": 6.45,
+     "end": 6.75,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "trabalho",
+     "start": 6.87,
+     "end": 7.17,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "com",
+     "start": 7.29,
+     "end": 7.59,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "a",
+     "start": 7.71,
+     "end": 8.01,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "logística",
+     "start": 8.13,
+     "end": 8.43,
+     "score": 0.9,
+     "vicio": true,
+     "vicio_tipo": "reinicio"
+    },
+    {
+     "word": "eu",
+     "start": 8.55,
+     "end": 8.85,
+     "score": 0.9
+    },
+    {
+     "word": "trabalho",
+     "start": 8.97,
+     "end": 9.27,
+     "score": 0.9
+    },
+    {
+     "word": "com",
+     "start": 9.39,
+     "end": 9.69,
+     "score": 0.9
+    },
+    {
+     "word": "logística",
+     "start": 9.81,
+     "end": 10.11,
+     "score": 0.9
+    },
+    {
+     "word": "há",
+     "start": 10.23,
+     "end": 10.53,
+     "score": 0.9
+    },
+    {
+     "word": "dez",
+     "start": 10.65,
+     "end": 10.95,
+     "score": 0.9
+    },
+    {
+     "word": "anos",
+     "start": 11.07,
+     "end": 11.37,
+     "score": 0.9
+    }
+   ],
+   "score": 0.6
+  },
+  {
+   "src": "A002",
+   "in": 15.0,
+   "out": 17.0,
+   "pilha": "lixo",
+   "grupo": 7,
+   "texto": "Pode passar",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "A002",
+   "com_audio": true,
+   "preview_in": 15.0,
+   "preview_out": 17.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "Pode",
+     "start": 15.05,
+     "end": 15.35,
+     "score": 0.9
+    },
+    {
+     "word": "passar",
+     "start": 15.47,
+     "end": 15.77,
+     "score": 0.9
+    }
+   ],
+   "score": 0.1
+  },
+  {
+   "src": "A002",
+   "in": 18.0,
+   "out": 20.0,
+   "pilha": "ouro",
+   "grupo": 7,
+   "texto": "Tá gravando",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "A002",
+   "com_audio": true,
+   "preview_in": 18.0,
+   "preview_out": 20.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "Tá",
+     "start": 18.05,
+     "end": 18.35,
+     "score": 0.9
+    },
+    {
+     "word": "gravando",
+     "start": 18.47,
+     "end": 18.77,
+     "score": 0.9
+    }
+   ],
+   "score": 0.2
+  }
+ ],
+ "modelo_grupos": "local",
+ "diarizacao": true,
+ "custo": {
+  "usd": 0.05,
+  "eleven_usd": 0.04,
+  "openrouter_usd": 0.01,
+  "jev_usd": 0.0
+ }
+}

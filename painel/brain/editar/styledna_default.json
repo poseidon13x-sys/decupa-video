@@ -1,0 +1,121 @@
+{
+  "versao": 1,
+  "descricao": "styleDNA v1 do editor de referência — perfil de MONTAGEM garimpado das analises ja feitas. Cada numero tem a FONTE do lado (bloco 'fontes' de cada modo). NAO e palpite: sai de gabarito medido (105_PANA/institucional-ref), do montador deterministico, dos perfis medidos do portfolio (19 videos) e do codigo de montagem do decupa. Os 2 modos sao os do diretor.py: 'pilula' (== --modo batida, batida-pura acelera-pro-drop) e 'institucional' (== --modo institucional, fala esqueleto + B-roll na batida + fecho com fala).",
+  "ajustes_default": {"intensidade": 0, "duracao": 0},
+  "presets_thelma": {
+    "_nota": "Referencia de UI: os 4 DNAs de direcao do Diretor generativo (protótipo). Servem so pra rotular o feeling; os NUMEROS efetivos saem dos 2 sliders 'intensidade' e 'duracao' aplicados sobre os modos abaixo.",
+    "dinamico":    {"label": "Dinamico / Alta energia", "intensidade": 0.8,  "duracao": -0.5},
+    "emocional":   {"label": "Emocional / Narrativo",   "intensidade": -0.3, "duracao": 0.5},
+    "corporativo": {"label": "Corporativo / Institucional", "intensidade": 0.0, "duracao": 0.2},
+    "clean":       {"label": "Clean / Estetico",        "intensidade": -0.6, "duracao": 0.7}
+  },
+
+  "pilula": {
+    "modo_diretor": "batida",
+    "resumo": "Aftermovie/pilula na batida: acelera pro drop, segura no drop, corte centrado no meio do take, muito subtrativo. Perfil de alta energia (show).",
+
+    "cortes_beats": {"pre_drop": [2, 1, 0.5], "drop": 2, "fade": 4},
+    "accel_05_bars": 1,
+    "energia_beats": {"alta": 1, "media": 2, "baixa": 4},
+    "limiar_fill": 1.6,
+
+    "posicao_corte": "mid",
+    "posicao_corte_frac": 0.50,
+
+    "janela_anti_repeticao": 2,
+    "cap_por_arquivo": 2,
+    "reuso": "nunca",
+    "gap_cena": 2,
+    "alongar_max": 1.6,
+
+    "pct_corte_no_beat": 0.57,
+    "plano_mediano_s": 1.1,
+    "min_corte_s": 0.74,
+    "cortes_por_min": 41,
+    "bpm_tipico": 123,
+
+    "compressao_alvo": 6.0,
+    "pref_dur_take_s": {"alvo": [4, 10], "penalizar_abaixo": 2.0},
+    "mediana_particao_s": 2.25,
+
+    "fontes": {
+      "cortes_beats.pre_drop": "diretor-ia-ref.md build_slots — PRE_DROP acelera por proximidade do drop: 2b (longe) -> 1b -> 0.5b (colado no drop).",
+      "cortes_beats.drop": "diretor-ia-ref.md — DROP 'segurado' em drop_beats=2 (op1 acelera-base); nao acelera no drop, fica 'quadrado' (montagem-e-ritmo.md secao 3).",
+      "cortes_beats.fade": "diretor-ia-ref.md build_slots — FADE em slots de 4 beats.",
+      "accel_05_bars": "diretor-ia-ref.md — accel_05=1 (op1); op2 build-agressivo usa 2 (0.5b comeca mais cedo).",
+      "energia_beats": "decupa apps/web/scripts/montar.ts:125 — energy>0.66 -> 1 beat, >0.38 -> 2 beats, senao 4 beats (energy-wave).",
+      "limiar_fill": "diretor-ia-ref.md + montagem-e-ritmo.md secao 3 — burst de 0.5b so em compasso com fill >=1.6 (max 1.3 nao dispara; 2.34 dispara).",
+      "posicao_corte": "diretor-ia-ref.md 'corte no MEIO do take' (source_mid, ignora peak_frac deliberadamente); confirmado pelo gabarito 105_PANA E7 (mediana 0.50, docs/estagio2-resultados.md).",
+      "janela_anti_repeticao": "diretor-ia-ref.md — noconsec=2 (nunca 2 do mesmo arquivo nos 2 ultimos cortes); pickDiverse+deConsecutive.",
+      "cap_por_arquivo": "diretor-ia-ref.md — CAP_FILE=2 (max 2 takes do mesmo arquivo na pool do slot).",
+      "pct_corte_no_beat": "perfil medido 'Aftermovie show' — 57% no beat (montagem-e-ritmo.md secao 4; skill decupa-montagem).",
+      "plano_mediano_s": "perfil medido 'Aftermovie show' — plano mediano 1.1s.",
+      "min_corte_s": "perfil medido 'Aftermovie show' — min. corte 0.74s.",
+      "cortes_por_min": "perfil medido 'Aftermovie show' — 41 cpm (picos 45-90).",
+      "bpm_tipico": "perfil medido 'Aftermovie show' — BPM 123 (referencia; o BPM real e sempre travado pelo editor).",
+      "compressao_alvo": "DECLARADO — derivado de 'aftermovie e fortemente subtrativo: 13-19% do pool aprovado vira usado' (selecao-de-takes.md secao 1) -> ~1/0.16 ~= 6:1. Sem medida direta de pilula.",
+      "pref_dur_take_s": "gabarito 105_PANA E7 — usa proporcionalmente MAIS takes 4-10s (24%/21%) que <2s (3%) (numeros.html secao 4).",
+      "mediana_particao_s": "corpus de visao clips_tagged_v6.json (1757 takes decupados de referência): mediana dur 2.25s (informativo; escala de decupagem, nao de montagem)."
+    }
+  },
+
+  "institucional": {
+    "modo_diretor": "institucional",
+    "resumo": "Institucional (padrao institucional-ref): a FALA e a espinha; abertura = fala por baixo + B-roll ilustrando por cima; corpo na batida; fecho com a fala. Respira mais, gruda menos no beat.",
+
+    "cortes_beats": {"pre_drop": [4, 3, 2], "drop": 2, "fade": 4},
+    "accel_05_bars": 0,
+    "energia_beats": {"alta": 2, "media": 3, "baixa": 4},
+    "limiar_fill": 1.6,
+
+    "posicao_corte": "mid",
+    "posicao_corte_frac": 0.50,
+
+    "janela_anti_repeticao": 1,
+    "cap_por_arquivo": 2,
+    "reuso": "nunca",
+    "gap_cena": 2,
+    "alongar_max": 1.6,
+
+    "pct_corte_no_beat": 0.47,
+    "plano_mediano_s": 1.17,
+    "min_corte_s": 1.08,
+    "cortes_por_min": 38,
+    "bpm_tipico": 129,
+
+    "compressao_alvo": 2.7,
+    "pref_dur_take_s": {"alvo": [4, 10], "penalizar_abaixo": 2.0},
+    "mediana_particao_s": 3.57,
+
+    "fala_esqueleto": true,
+
+    "fontes": {
+      "cortes_beats.pre_drop": "DECLARADO — institucional raramente tem drop de EDM; comeca lento (4b) e assenta em 2b, casando a 'cadencia constante 2-3 beats' do preset corporativo (diretor-ia-thelma.md secao 2).",
+      "cortes_beats.drop": "diretor-ia-ref.md (drop segurado 2b) — reaproveitado; institucional prioriza a frase de fala sobre o drop.",
+      "cortes_beats.fade": "diretor-ia-ref.md build_slots — FADE em slots de 4 beats.",
+      "accel_05_bars": "DECLARADO 0 — institucional nao dispara rajada de 0.5b por padrao (respira mais; % no beat baixo 47%).",
+      "energia_beats": "decupa apps/web/scripts/montar-narrativo.ts:132 (en>0.66 -> 1 beat, senao 2) ELEVADO a 2-3 pelo piso min_corte_s=1.08 e pela cadencia corporativa; plano medido 1.17s @129bpm ~= 2.5 beats.",
+      "limiar_fill": "diretor-ia-ref.md — 1.6 (so relevante se a trilha institucional tiver drop).",
+      "posicao_corte": "gabarito de eventos reais E7 — corte centrado no meio, mediana 0.50 (docs/estagio2-resultados.md; numeros.html secao 4).",
+      "janela_anti_repeticao": "decupa apps/web/scripts/montar.ts — nao repete o mesmo arquivo em cortes seguidos (janela 1) + varia o offset a cada reuso (skill decupa-montagem).",
+      "cap_por_arquivo": "diretor-ia-ref.md — CAP_FILE=2 (reaproveitado).",
+      "pct_corte_no_beat": "perfil medido 'Institucional' — 47% no beat (montagem-e-ritmo.md secao 4; skill decupa-montagem).",
+      "plano_mediano_s": "perfil medido 'Institucional' — plano mediano 1.17s.",
+      "min_corte_s": "perfil medido 'Institucional' — min. corte 1.08s.",
+      "cortes_por_min": "perfil medido 'Institucional' — 38 cpm.",
+      "bpm_tipico": "perfil medido 'Institucional' — BPM 129 (referencia; BPM real sempre travado pelo editor).",
+      "compressao_alvo": "gabarito 105_PANA — ouro 11.85min de 32.1min de bruto = 2.7:1 (docs/estagio2-resultados.md; numeros.html secao 4).",
+      "pref_dur_take_s": "gabarito 105_PANA E7 — usa proporcionalmente MAIS takes 4-10s (24%/21%) que <2s (3%) (numeros.html secao 4).",
+      "mediana_particao_s": "gabarito 105_PANA — mediana de particao da decupagem 3.57s (docs/estagio2-resultados.md)."
+    }
+  },
+
+  "ducking_ref": {
+    "_nota": "So referencia (o acabamento de audio vive na aba Audio / audio_acabamento.py, W5). Deixado aqui pra o styleDNA carregar a assinatura de ducking do editor num lugar so.",
+    "reducao_db": -16,
+    "musica_sob_fala_db": -22,
+    "rampa_entrada_s": 0.25,
+    "rampa_saida_s": 0.35,
+    "fonte": "decupa montar-store.ts (base -6 + duck -16 = -22 sob fala); use-montar-narrativo.ts (rampa 0.25 entrada / 0.35 saida); skill decupa-montagem. Assinatura verbatim do editor (poucos keyframes longos, platos unidos, comeca 2-3s antes) no CONTRATO.md."
+  }
+}

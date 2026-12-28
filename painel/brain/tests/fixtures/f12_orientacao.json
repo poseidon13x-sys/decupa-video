@@ -1,0 +1,72 @@
+{
+  "sequencia_vertical": {"w": 1080, "h": 1920},
+  "origens": [
+    {
+      "id": "sony_vertical",
+      "path": "C:/fixtures/sony/SONY_VERTICAL.MP4",
+      "stream": {"width": 1080, "height": 1920},
+      "esperado": {
+        "codificada": [1080, 1920],
+        "exibida": [1080, 1920],
+        "rotacaoMetadado": 0,
+        "rotacaoAplicar": 0,
+        "proveniencia": "dimensions",
+        "degradado": true,
+        "escala": 100.0
+      }
+    },
+    {
+      "id": "vertical_displaymatrix",
+      "path": "C:/fixtures/canon/CANON_VERTICAL.MOV",
+      "stream": {
+        "width": 3840,
+        "height": 2160,
+        "side_data_list": [
+          {
+            "side_data_type": "Display Matrix",
+            "displaymatrix": "rotation of -90.00 degrees",
+            "rotation": -90
+          }
+        ]
+      },
+      "esperado": {
+        "codificada": [3840, 2160],
+        "exibida": [2160, 3840],
+        "rotacaoMetadado": -90,
+        "rotacaoAplicar": 0,
+        "proveniencia": "displaymatrix",
+        "degradado": false,
+        "escala": 50.0
+      }
+    },
+    {
+      "id": "horizontal",
+      "path": "C:/fixtures/drone/HORIZONTAL.MP4",
+      "stream": {"width": 1920, "height": 1080},
+      "esperado": {
+        "codificada": [1920, 1080],
+        "exibida": [1920, 1080],
+        "rotacaoMetadado": 0,
+        "rotacaoAplicar": 0,
+        "proveniencia": "dimensions",
+        "degradado": true,
+        "escala": 177.7778
+      }
+    },
+    {
+      "id": "override_manual",
+      "path": "C:/fixtures/manual/SEM_META.MP4",
+      "stream": {"width": 1920, "height": 1080},
+      "override": 90,
+      "esperado": {
+        "codificada": [1920, 1080],
+        "exibida": [1080, 1920],
+        "rotacaoMetadado": 0,
+        "rotacaoAplicar": 90,
+        "proveniencia": "manual",
+        "degradado": false,
+        "escala": 100.0
+      }
+    }
+  ]
+}

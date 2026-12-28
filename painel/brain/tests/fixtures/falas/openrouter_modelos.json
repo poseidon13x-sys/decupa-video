@@ -1,0 +1,49 @@
+{
+ "_nota": "Recorte sintético de GET https://openrouter.ai/api/v1/models (formato de 25/09/2026): preços em string US$/token.",
+ "estruturados": {
+  "data": [
+   {"id": "openai/gpt-6-luna", "canonical_slug": "openai/gpt-6-luna-20260922", "name": "OpenAI: GPT-6 Luna",
+    "context_length": 1050000,
+    "architecture": {"modality": "text->text", "input_modalities": ["text"], "output_modalities": ["text"]},
+    "pricing": {"prompt": "0.0000001", "completion": "0.0000005", "input_cache_read": "0.00000001"},
+    "top_provider": {"context_length": 1050000, "max_completion_tokens": 128000},
+    "supported_parameters": ["max_tokens", "reasoning", "response_format", "seed", "structured_outputs", "tools"],
+    "benchmarks": {"artificial_analysis": {"intelligence_index": 37.3, "coding_index": 30.1}},
+    "reasoning": {"mandatory": false, "default_enabled": true,
+                  "supported_efforts": ["none", "minimal", "low", "medium", "high", "xhigh", "max"],
+                  "default_effort": "medium"}},
+   {"id": "anthropic/claude-opus-5.5", "name": "Anthropic: Claude Opus 5.5",
+    "context_length": 1000000,
+    "architecture": {"output_modalities": ["text"]},
+    "pricing": {"prompt": "0.000004", "completion": "0.00002", "input_cache_read": "0.0000004", "input_cache_write": "0.000005"},
+    "supported_parameters": ["max_tokens", "reasoning", "response_format", "structured_outputs", "stop"],
+    "benchmarks": {"artificial_analysis": {"intelligence_index": 57.6}},
+    "reasoning": {"mandatory": true, "supported_efforts": ["low", "medium", "high", "xhigh", "max"], "default_effort": "high"}},
+   {"id": "novo/modelo-barato", "name": "Novo: Modelo Barato",
+    "context_length": 262144,
+    "architecture": {"output_modalities": ["text"]},
+    "pricing": {"prompt": "0.00000005", "completion": "0.0000002"},
+    "supported_parameters": ["max_tokens", "response_format", "structured_outputs", "temperature", "seed"],
+    "benchmarks": {"artificial_analysis": {"intelligence_index": 31.0}}},
+   {"id": "novo/modelo-barato:free", "name": "Novo: Modelo Barato (free)",
+    "context_length": 262144, "architecture": {"output_modalities": ["text"]},
+    "pricing": {"prompt": "0", "completion": "0"},
+    "supported_parameters": ["structured_outputs"]},
+   {"id": "openrouter/auto", "name": "Auto Router", "context_length": 2000000,
+    "architecture": {"output_modalities": ["text"]},
+    "pricing": {"prompt": "-1", "completion": "-1"}, "supported_parameters": ["structured_outputs"]},
+   {"id": "velho/modelo-que-sai", "name": "Velho", "context_length": 128000,
+    "architecture": {"output_modalities": ["text"]},
+    "pricing": {"prompt": "0.000001", "completion": "0.000002"},
+    "supported_parameters": ["structured_outputs"], "expiration_date": "2026-09-30"}
+  ]
+ },
+ "decisoes": {
+  "data": [
+   {"id": "typesafe/jev-1.13", "name": "TypeSafe: Jev 1.13", "context_length": 32000,
+    "architecture": {"modality": "text->decisions", "input_modalities": ["text"], "output_modalities": ["decisions"]},
+    "pricing": {"prompt": "0.000000042", "completion": "0"},
+    "supported_parameters": []}
+  ]
+ }
+}

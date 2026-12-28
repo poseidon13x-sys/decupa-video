@@ -1,0 +1,2 @@
+Coloque aqui os seus arquivos .cube, ou escolha outra pasta em Livre > Grading.
+Nenhum LUT acompanha o projeto.

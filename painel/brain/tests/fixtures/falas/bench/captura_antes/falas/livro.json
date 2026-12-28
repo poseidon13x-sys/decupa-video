@@ -1,0 +1,184 @@
+{
+ "schema": 1,
+ "projetoId": "bench-ficticio",
+ "versao": 4,
+ "atualizadoEm": "2026-09-25T10:00:00",
+ "entradas": {
+  "lote:lote-bench": {
+   "tipo": "lote",
+   "rotulo": "Bench · fila",
+   "manifesto": "G:/bench ficticio/_decupar/lotes/lote-bench/DECUPADO_FALA_manifest.json",
+   "pastaAnalise": "G:/bench ficticio/_decupar/lotes/lote-bench/analise_fala",
+   "impressao": "ea7269a2",
+   "acervo": "",
+   "lote": "lote-bench",
+   "publicadoEm": "2026-09-25T09:00:00",
+   "estado": "ok",
+   "erro": "",
+   "fontes": {
+    "f32a840d": {
+     "original": "G:/bench ficticio/A001.MP4",
+     "arquivo": "A001.MP4",
+     "src": "A001",
+     "midia": "video",
+     "estado": "ok"
+    },
+    "34875cf0": {
+     "original": "G:/bench ficticio/A002.MP4",
+     "arquivo": "A002.MP4",
+     "src": "A002",
+     "midia": "video",
+     "estado": "ok"
+    }
+   }
+  }
+ },
+ "decisoes": {
+  "trechos": {
+   "f32a840d.cb6b30ea.0": {
+    "palavrasFora": [
+     {
+      "i": 0,
+      "word": "Então",
+      "start": 1.0
+     },
+     {
+      "i": 7,
+      "word": "é",
+      "start": 3.94
+     },
+     {
+      "i": 10,
+      "word": "né",
+      "start": 5.2
+     },
+     {
+      "i": 99,
+      "word": "xyz",
+      "start": 3.0
+     }
+    ],
+    "escolhido": true,
+    "ordem": 2,
+    "ref": {
+     "in": 1.0,
+     "out": 6.0,
+     "texto": "Então eu acho que o evento foi é muito bom né"
+    }
+   },
+   "f32a840d.36026fb1.0": {
+    "palavrasFora": [
+     {
+      "i": 0,
+      "word": "A",
+      "start": 7.0
+     },
+     {
+      "i": 1,
+      "word": "gente",
+      "start": 7.42
+     },
+     {
+      "i": 2,
+      "word": "fo",
+      "start": 7.84
+     }
+    ],
+    "ref": {
+     "in": 7.0,
+     "out": 11.0,
+     "texto": "A gente fo a gente foi muito bem recebido"
+    }
+   },
+   "f32a840d.8eec0f64.0": {
+    "escolhido": true,
+    "ordem": 1,
+    "favorito": true,
+    "ref": {
+     "in": 12.0,
+     "out": 16.0,
+     "texto": "A gente foi muito bem recebido aqui"
+    }
+   },
+   "34875cf0.5bb85dcf.0": {
+    "palavrasFora": [
+     {
+      "i": 4,
+      "word": "lindo",
+      "start": 2.18
+     },
+     {
+      "i": 8,
+      "word": "também",
+      "start": 3.86
+     }
+    ],
+    "escolhido": true,
+    "ordem": 3,
+    "favorito": true,
+    "ref": {
+     "in": 0.5,
+     "out": 5.5,
+     "texto": "O espaço é lindo lindo e a comida também"
+    }
+   },
+   "34875cf0.85a8f5.0": {
+    "palavrasFora": [
+     {
+      "i": 0,
+      "word": "eu",
+      "start": 6.4
+     },
+     {
+      "i": 1,
+      "word": "trabalho",
+      "start": 6.82
+     },
+     {
+      "i": 2,
+      "word": "com",
+      "start": 7.24
+     },
+     {
+      "i": 3,
+      "word": "a",
+      "start": 7.66
+     },
+     {
+      "i": 4,
+      "word": "logística",
+      "start": 8.08
+     }
+    ],
+    "ref": {
+     "in": 6.0,
+     "out": 14.0,
+     "texto": "eu trabalho com a logística eu trabalho com logística há dez anos"
+    },
+    "pausasCortadas": [
+     {
+      "start": 6.2,
+      "end": 6.4
+     }
+    ]
+   },
+   "f32a840d.deadbeef.0": {
+    "escolhido": true,
+    "ordem": 9
+   }
+  },
+  "pessoas": {},
+  "orfas": [
+   {
+    "trechoId": "0000.1111.0",
+    "fonteId": "0000",
+    "textoAntigo": "texto velho",
+    "decisao": {
+     "escolhido": true
+    },
+    "desde": "2026-09-25T09:30:00",
+    "entradaId": "lote:lote-bench"
+   }
+  ]
+ }
+}

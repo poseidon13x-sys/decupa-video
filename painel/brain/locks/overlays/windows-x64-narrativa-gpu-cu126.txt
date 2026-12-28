@@ -1,0 +1,10 @@
+# Overlay GPU (CUDA 12.6) do runtime Narrativa Windows x64 — candidate_not_announced
+# Aplica-se POR CIMA de brain/locks/windows-x64-narrativa.txt (lock base, não alterado).
+# Troca só as duas rodas abaixo; torchaudio 2.11.0 (CPU) e o resto do lock base ficam.
+# Instalar SEMPRE com: --no-index --find-links <wheelhouse> --no-deps --require-hashes
+# Origem: https://download.pytorch.org/whl/cu126 (baixado em 25/09/2026).
+# Doc: docs/release/NARRATIVA-GPU-CU126-WINDOWS-X64-2026-09-25.md
+torch==2.13.0+cu126 \
+    --hash=sha256:380081ea098bf2b9e727aa85205d94790d884d17c62df3bb00a4f6a1047010a2
+torchvision==0.28.0+cu126 \
+    --hash=sha256:4a82a21e12ef9025ec37d1bab065bfb4c56815290861d3ac4bfc10b0d745e919

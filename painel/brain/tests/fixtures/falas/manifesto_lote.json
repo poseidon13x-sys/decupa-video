@@ -1,0 +1,362 @@
+{
+ "sequencia": {
+  "fps": 29.97,
+  "w": 3840,
+  "h": 2160
+ },
+ "originais": {
+  "C0001": "G:/evento exemplo/1/C0001.MP4",
+  "ABERTURA": "G:/evento exemplo/narra/ABERTURA.wav"
+ },
+ "resolucoes": {
+  "G:/evento exemplo/1/C0001.MP4": [
+   3840,
+   2160
+  ],
+  "G:/evento exemplo/narra/ABERTURA.wav": [
+   1920,
+   1080
+  ]
+ },
+ "orientacoes": {
+  "G:/evento exemplo/1/C0001.MP4": "paisagem",
+  "G:/evento exemplo/narra/ABERTURA.wav": "paisagem"
+ },
+ "midias": {
+  "C0001": "video",
+  "ABERTURA": "audio"
+ },
+ "audios": {
+  "C0001": "analise_fala/audio/C0001.wav",
+  "ABERTURA": "analise_fala/audio/ABERTURA.wav"
+ },
+ "takes": [
+  {
+   "src": "C0001",
+   "in": 12.0,
+   "out": 25.4,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "É a realização de um éé sonho né porque a gente sempre quis isso",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "C0001",
+   "com_audio": true,
+   "preview_in": 12.0,
+   "preview_out": 25.4,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "É",
+     "start": 12.0,
+     "end": 12.34,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 12.42,
+     "end": 12.76,
+     "score": 0.9
+    },
+    {
+     "word": "realização",
+     "start": 12.84,
+     "end": 13.18,
+     "score": 0.9
+    },
+    {
+     "word": "de",
+     "start": 13.26,
+     "end": 13.6,
+     "score": 0.9
+    },
+    {
+     "word": "um",
+     "start": 13.68,
+     "end": 14.02,
+     "score": 0.9
+    },
+    {
+     "word": "éé",
+     "start": 14.1,
+     "end": 14.44,
+     "score": 0.9,
+     "vicio": true
+    },
+    {
+     "word": "sonho",
+     "start": 14.52,
+     "end": 14.86,
+     "score": 0.9
+    },
+    {
+     "word": "né",
+     "start": 15.45,
+     "end": 15.79,
+     "score": 0.9
+    },
+    {
+     "word": "porque",
+     "start": 15.96,
+     "end": 16.3,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 16.38,
+     "end": 16.72,
+     "score": 0.9
+    },
+    {
+     "word": "gente",
+     "start": 16.8,
+     "end": 17.14,
+     "score": 0.9
+    },
+    {
+     "word": "sempre",
+     "start": 17.22,
+     "end": 17.56,
+     "score": 0.9
+    },
+    {
+     "word": "quis",
+     "start": 17.64,
+     "end": 17.98,
+     "score": 0.9
+    },
+    {
+     "word": "isso",
+     "start": 18.06,
+     "end": 18.4,
+     "score": 0.9
+    }
+   ],
+   "pausas": [
+    {
+     "start": 14.86,
+     "end": 15.45,
+     "dur": 0.59,
+     "classe": "respiro",
+     "cortada": false
+    }
+   ]
+  },
+  {
+   "src": "C0001",
+   "in": 30.0,
+   "out": 36.5,
+   "pilha": "variacao",
+   "grupo": null,
+   "texto": "Obrigado a todos que vieram.",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "C0001",
+   "com_audio": true,
+   "preview_in": 30.0,
+   "preview_out": 36.5,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "Obrigado",
+     "start": 30.0,
+     "end": 30.34,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 30.42,
+     "end": 30.76,
+     "score": 0.9
+    },
+    {
+     "word": "todos",
+     "start": 30.84,
+     "end": 31.18,
+     "score": 0.9
+    },
+    {
+     "word": "que",
+     "start": 31.26,
+     "end": 31.6,
+     "score": 0.9
+    },
+    {
+     "word": "vieram.",
+     "start": 31.68,
+     "end": 32.02,
+     "score": 0.9
+    }
+   ],
+   "pausas": []
+  },
+  {
+   "src": "C0001",
+   "in": 40.0,
+   "out": 52.0,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "A comida estava maravilhosa e o ambiente também",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "C0001",
+   "com_audio": true,
+   "preview_in": 40.0,
+   "preview_out": 52.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "A",
+     "start": 40.0,
+     "end": 40.34,
+     "score": 0.9
+    },
+    {
+     "word": "comida",
+     "start": 40.42,
+     "end": 40.76,
+     "score": 0.9
+    },
+    {
+     "word": "estava",
+     "start": 40.84,
+     "end": 41.18,
+     "score": 0.9
+    },
+    {
+     "word": "maravilhosa",
+     "start": 41.26,
+     "end": 41.6,
+     "score": 0.9
+    },
+    {
+     "word": "e",
+     "start": 41.68,
+     "end": 42.02,
+     "score": 0.9
+    },
+    {
+     "word": "o",
+     "start": 42.1,
+     "end": 42.44,
+     "score": 0.9
+    },
+    {
+     "word": "ambiente",
+     "start": 42.52,
+     "end": 42.86,
+     "score": 0.9
+    },
+    {
+     "word": "também",
+     "start": 42.94,
+     "end": 43.28,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "src": "C0001",
+   "in": 60.0,
+   "out": 63.0,
+   "pilha": "duvida",
+   "grupo": null,
+   "texto": "obrigado",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_01",
+   "audio_id": "C0001",
+   "com_audio": true,
+   "preview_in": 60.0,
+   "preview_out": 63.0,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "obrigado",
+     "start": 60.0,
+     "end": 60.34,
+     "score": 0.9
+    }
+   ],
+   "pausas": []
+  },
+  {
+   "src": "C0001",
+   "in": 70.0,
+   "out": 75.0,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "obrigado",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_01",
+   "audio_id": "C0001",
+   "com_audio": true,
+   "preview_in": 70.0,
+   "preview_out": 75.0,
+   "sprite": "",
+   "palavras": [],
+   "pausas": []
+  },
+  {
+   "src": "ABERTURA",
+   "in": 0.0,
+   "out": 8.2,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "Sejam todos bem-vindos à evento do bem",
+   "frac_diretor": 0.0,
+   "falante": "",
+   "audio_id": "ABERTURA",
+   "com_audio": true,
+   "preview_in": 0.0,
+   "preview_out": 8.2,
+   "sprite": "",
+   "palavras": [
+    {
+     "word": "Sejam",
+     "start": 0.0,
+     "end": 0.34,
+     "score": 0.9
+    },
+    {
+     "word": "todos",
+     "start": 0.42,
+     "end": 0.76,
+     "score": 0.9
+    },
+    {
+     "word": "bem-vindos",
+     "start": 0.84,
+     "end": 1.18,
+     "score": 0.9
+    },
+    {
+     "word": "à",
+     "start": 1.26,
+     "end": 1.6,
+     "score": 0.9
+    },
+    {
+     "word": "evento",
+     "start": 1.68,
+     "end": 2.02,
+     "score": 0.9
+    },
+    {
+     "word": "do",
+     "start": 2.1,
+     "end": 2.44,
+     "score": 0.9
+    },
+    {
+     "word": "bem",
+     "start": 2.52,
+     "end": 2.86,
+     "score": 0.9
+    }
+   ],
+   "pausas": []
+  }
+ ],
+ "modelo_grupos": "local",
+ "diarizacao": true
+}

@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "descricao": "Banco fixo de perguntas da narrativa da fala (fala 2.0, F3). `comuns` = perguntas que o CÓDIGO faz (duração, destino, quem escolhe as falas); `por_tipo` = reserva quando a IA não responde (institucional, casamento, testemunho). Formato AskUserQuestion do contrato: header ≤ 12, 2 a 4 opções com label ≤ 60; «decida por mim» é posto pelo código. Campos aditivos nas opções: `valor_s` (duração em segundos) e `valor` (chave estável da resposta). Texto genérico, sem dado de cliente.",
+ "comuns": {
+  "duracao": {
+   "id": "duracao", "header": "Duração", "multi_select": false,
+   "question": "Quanto tempo de fala você quer?",
+   "opcoes_s": [15, 30, 45, 60, 90, 120, 180, 300],
+   "preferidas_s": [30, 60, 120]
+  },
+  "uso": {
+   "id": "uso", "header": "Destino", "multi_select": false,
+   "question": "Pra onde vai o vídeo?",
+   "options_por_tipo": {
+    "institucional": [
+     {"label": "Institucional interno", "valor": "institucional"},
+     {"label": "Redes sociais (Reels, LinkedIn)", "valor": "redes"},
+     {"label": "Telão do evento", "valor": "telao"}
+    ],
+    "casamento": [
+     {"label": "Filme do casamento", "valor": "filme"},
+     {"label": "Teaser para as redes", "valor": "redes"},
+     {"label": "Telão da festa", "valor": "telao"}
+    ],
+    "testemunho": [
+     {"label": "Depoimento para o site", "valor": "site"},
+     {"label": "Redes sociais", "valor": "redes"},
+     {"label": "Apresentação interna", "valor": "institucional"}
+    ]
+   }
+  },
+  "quem_escolhe": {
+   "id": "quem_escolhe", "header": "Falas", "multi_select": false,
+   "question": "Quem escolhe as falas? Você pode marcar nos cards embaixo (★ obrigatória · ✕ fora) ou deixar comigo.",
+   "options": [
+    {"label": "Proponha com as {n} fortes", "label_sem_fortes": "Proponha com as melhores", "valor": "fortes"},
+    {"label": "Só as que eu marcar", "valor": "so_marcadas"},
+    {"label": "Marco algumas e você completa", "valor": "completar"}
+   ]
+  }
+ },
+ "por_tipo": {
+  "institucional": [
+   {"id": "reserva_abertura", "header": "Abertura", "multi_select": false,
+    "question": "Como o vídeo começa?",
+    "options": [{"label": "Com quem apresenta o encontro"}, {"label": "Com a fala mais emocionante"}, {"label": "Com uma frase curta e forte"}]},
+   {"id": "reserva_foco", "header": "Foco", "multi_select": false,
+    "question": "Qual é o foco principal do vídeo?",
+    "options": [{"label": "As pessoas e a integração"}, {"label": "O que o encontro entregou"}, {"label": "O futuro e os próximos passos"}]},
+   {"id": "reserva_tom", "header": "Tom", "multi_select": false,
+    "question": "Qual tom você prefere?",
+    "options": [{"label": "Emocionado", "valor": "emocionado"}, {"label": "Leve e alegre", "valor": "engracado"}, {"label": "Institucional", "valor": "institucional"}]}
+  ],
+  "casamento": [
+   {"id": "reserva_abertura", "header": "Abertura", "multi_select": false,
+    "question": "Como o filme começa?",
+    "options": [{"label": "Com como o casal se conheceu"}, {"label": "Com uma declaração"}, {"label": "Com a emoção do grande dia"}]},
+   {"id": "reserva_foco", "header": "Foco", "multi_select": false,
+    "question": "O que não pode faltar?",
+    "options": [{"label": "A história do casal"}, {"label": "O que um admira no outro"}, {"label": "Família e amigos"}]},
+   {"id": "reserva_tom", "header": "Tom", "multi_select": false,
+    "question": "Qual tom você prefere?",
+    "options": [{"label": "Emocionado", "valor": "emocionado"}, {"label": "Divertido", "valor": "engracado"}, {"label": "Romântico e calmo", "valor": "neutro"}]}
+  ],
+  "testemunho": [
+   {"id": "reserva_abertura", "header": "Abertura", "multi_select": false,
+    "question": "Como o depoimento começa?",
+    "options": [{"label": "Com quem a pessoa é"}, {"label": "Com o desafio que ela tinha"}, {"label": "Com o resultado"}]},
+   {"id": "reserva_foco", "header": "Foco", "multi_select": false,
+    "question": "Qual é o foco principal?",
+    "options": [{"label": "O antes e o depois"}, {"label": "A experiência da pessoa"}, {"label": "A recomendação final"}]},
+   {"id": "reserva_tom", "header": "Tom", "multi_select": false,
+    "question": "Qual tom você prefere?",
+    "options": [{"label": "Emocionado", "valor": "emocionado"}, {"label": "Leve", "valor": "engracado"}, {"label": "Sóbrio e informativo", "valor": "neutro"}]}
+  ]
+ }
+}

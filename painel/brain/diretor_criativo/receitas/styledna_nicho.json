@@ -1,0 +1,97 @@
+{
+  "tipo": "nicho",
+  "fonte": "estimado_literatura",
+  "nota": "NÃO é medição de vídeo nenhum (proibido baixar vídeo da internet). É a tradução number-izada do conhecimento-destilado.md, servindo de baseline/controle pro julgamento A/B/C. Todo campo é calibrável e carrega a seção do documento de onde a estimativa saiu.",
+  "n_videos": 0,
+  "videos": [],
+  "dur_total_min": 0.0,
+  "n_cortes_total": 0,
+  "deteccao": {
+    "detector": "nenhum — sem shot-detection (não medido em vídeo)",
+    "fonte": "n/a",
+    "calibravel": true
+  },
+  "duracoes": {
+    "mediana_s": 0.9,
+    "media_s": 1.05,
+    "p10_s": 0.25,
+    "p90_s": 2.6,
+    "cv": 0.55,
+    "mediana_beats": 1.86,
+    "p10_beats": 0.517,
+    "p90_beats": 5.373,
+    "fonte": "conhecimento-destilado.md §A — 'cortar sempre na batida cheia = anti-pattern nº1'; 'antecipar cria tensão, atrasar cria peso'; 1/16 antes do downbeat a 124 BPM ≈ 121ms (cálculo direto, não medido); conhecimento-destilado.md §C — gramática do aftermovie (3 atos, clímax, slow-mo 'secret sauce')",
+    "calibravel": true
+  },
+  "repeticao": {
+    "run_max": 2,
+    "run_max_por_video": [],
+    "taxa_pares_similares": 0.22,
+    "tolerancia_frac": 0.15,
+    "fonte": "conhecimento-destilado.md §A — 'cortar sempre na batida cheia = anti-pattern nº1'; 'antecipar cria tensão, atrasar cria peso'; 1/16 antes do downbeat a 124 BPM ≈ 121ms (cálculo direto, não medido)",
+    "calibravel": true
+  },
+  "bursts": {
+    "n": 0,
+    "taxa_por_min": 1.4,
+    "frac_em_fill": 0.75,
+    "limiar_dur_rel": 0.5,
+    "limiar_run": 3,
+    "fonte": "conhecimento-destilado.md §D — tabela de gatilhos de slow-mo/ramp/burst/hero",
+    "calibravel": true
+  },
+  "heroes": {
+    "n": 0,
+    "taxa_por_min": 0.5,
+    "frac_no_drop": 0.65,
+    "limiar_dur_rel": 2.0,
+    "fonte": "conhecimento-destilado.md §D — tabela de gatilhos de slow-mo/ramp/burst/hero; conhecimento-destilado.md §C — gramática do aftermovie (3 atos, clímax, slow-mo 'secret sauce')",
+    "calibravel": true
+  },
+  "arco": {
+    "densidade_por_terco_cpm": [
+      9.0,
+      15.0,
+      17.0
+    ],
+    "densidade_por_secao_cpm": {
+      "pre_drop": 8.0,
+      "drop": 16.0,
+      "fade": 12.0
+    },
+    "fonte": "conhecimento-destilado.md §C — gramática do aftermovie (3 atos, clímax, slow-mo 'secret sauce') (item 2 e 3: clímax separa o bom do medíocre; final pede MAIS épico que o clímax — contra-intuitivo)",
+    "calibravel": true
+  },
+  "microtiming": {
+    "frac_no_grid": 0.35,
+    "frac_antecipado": 0.4,
+    "frac_atrasado": 0.25,
+    "offset_ms_p50": 121.0,
+    "offset_ms_abs_p50": 121.0,
+    "offset_ms_p10": -169.4,
+    "offset_ms_p90": 169.4,
+    "limiar_grid_ms": 40.0,
+    "fonte": "conhecimento-destilado.md §A — 'cortar sempre na batida cheia = anti-pattern nº1'; 'antecipar cria tensão, atrasar cria peso'; 1/16 antes do downbeat a 124 BPM ≈ 121ms (cálculo direto, não medido)",
+    "calibravel": true
+  },
+  "respiros": {
+    "n_pos_burst": 0,
+    "frac_burst_seguido": 0.5,
+    "dur_mediana_s": 2.4,
+    "limiar_dur_rel": 1.5,
+    "fonte": "conhecimento-destilado.md §C — gramática do aftermovie (3 atos, clímax, slow-mo 'secret sauce')",
+    "calibravel": true
+  },
+  "slowmo": {
+    "status": "estimado_qualitativo",
+    "frac_do_total": 0.12,
+    "gatilho": "pico emocional/ação alta; nunca difuso",
+    "fps_origem_min": 50.0,
+    "plano_b": "Optical Flow do Premiere se fps_origem < 50 (opt-in do editor)",
+    "fonte": "conhecimento-destilado.md §C — gramática do aftermovie (3 atos, clímax, slow-mo 'secret sauce') (item 4: 'secret sauce', dilui se usado em tudo) — conhecimento-destilado.md §D — tabela de gatilhos de slow-mo/ramp/burst/hero",
+    "calibravel": true
+  },
+  "fontes": [
+    "conhecimento-destilado.md (íntegra) — rodapé lista as 8 fontes primárias (Robin Piree, StudioBinder/No Film School Murch, Bitcut/FilmDaft beat-sync, Premiumbeat/Wedcuts slow-mo, Riverside/Frame.io speed ramp, arXiv 2507.02790, arXiv 2210.05766, Adobe/Creative COW Time Remapping, Ticket Fairy)"
+  ]
+}

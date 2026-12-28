@@ -1,0 +1,152 @@
+{
+ "schema_version": 2,
+ "acervo_nome": "noivos",
+ "sequencia": {
+  "fps": 29.97
+ },
+ "originais": {
+  "IMAGEM": "G:/evento exemplo/2/IMAGEM.MOV",
+  "DEPOIMENTO_02": "G:/evento exemplo/2/DEPOIMENTO_02.MOV"
+ },
+ "takes": [
+  {
+   "src": "IMAGEM",
+   "in": 0,
+   "out": 3,
+   "pilha": "ouro"
+  },
+  {
+   "src": "DEPOIMENTO_02",
+   "in": 3,
+   "out": 9.5,
+   "pilha": "ouro"
+  }
+ ],
+ "lixo": [],
+ "movimento": {
+  "estado": "concluido",
+  "vazio": false
+ },
+ "anotacoes": {
+  "fala": {
+   "sequencia": {
+    "fps": 29.97,
+    "w": 3840,
+    "h": 2160
+   },
+   "originais": {
+    "DEPOIMENTO_02": "G:/evento exemplo/2/DEPOIMENTO_02.MOV"
+   },
+   "midias": {
+    "DEPOIMENTO_02": "video"
+   },
+   "audios": {
+    "DEPOIMENTO_02": "analise_fala/audio/DEPOIMENTO_02.wav"
+   },
+   "takes": [
+    {
+     "src": "DEPOIMENTO_02",
+     "in": 3.0,
+     "out": 9.5,
+     "pilha": "ouro",
+     "grupo": null,
+     "texto": "Foi um dia inesquecível pra gente",
+     "frac_diretor": 0.0,
+     "falante": "SPEAKER_00",
+     "audio_id": "DEPOIMENTO_02",
+     "com_audio": true,
+     "preview_in": 3.0,
+     "preview_out": 9.5,
+     "sprite": "",
+     "palavras": [
+      {
+       "word": "Foi",
+       "start": 3.0,
+       "end": 3.34,
+       "score": 0.9
+      },
+      {
+       "word": "um",
+       "start": 3.42,
+       "end": 3.76,
+       "score": 0.9
+      },
+      {
+       "word": "dia",
+       "start": 3.84,
+       "end": 4.18,
+       "score": 0.9
+      },
+      {
+       "word": "inesquecível",
+       "start": 4.26,
+       "end": 4.6,
+       "score": 0.9
+      },
+      {
+       "word": "pra",
+       "start": 4.68,
+       "end": 5.02,
+       "score": 0.9
+      },
+      {
+       "word": "gente",
+       "start": 5.1,
+       "end": 5.44,
+       "score": 0.9
+      }
+     ],
+     "pausas": []
+    },
+    {
+     "src": "DEPOIMENTO_02",
+     "in": 15.0,
+     "out": 19.0,
+     "pilha": "variacao",
+     "grupo": null,
+     "texto": "Voltamos no ano que vem",
+     "frac_diretor": 0.0,
+     "falante": "SPEAKER_00",
+     "audio_id": "DEPOIMENTO_02",
+     "com_audio": true,
+     "preview_in": 15.0,
+     "preview_out": 19.0,
+     "sprite": "",
+     "palavras": [
+      {
+       "word": "Voltamos",
+       "start": 15.0,
+       "end": 15.34,
+       "score": 0.9
+      },
+      {
+       "word": "no",
+       "start": 15.42,
+       "end": 15.76,
+       "score": 0.9
+      },
+      {
+       "word": "ano",
+       "start": 15.84,
+       "end": 16.18,
+       "score": 0.9
+      },
+      {
+       "word": "que",
+       "start": 16.26,
+       "end": 16.6,
+       "score": 0.9
+      },
+      {
+       "word": "vem",
+       "start": 16.68,
+       "end": 17.02,
+       "score": 0.9
+      }
+     ],
+     "pausas": []
+    }
+   ]
+  }
+ }
+}

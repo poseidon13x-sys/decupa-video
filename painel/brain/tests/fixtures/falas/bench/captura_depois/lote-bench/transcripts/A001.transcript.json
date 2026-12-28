@@ -1,0 +1,187 @@
+{
+ "segmentos": [
+  {
+   "start": 1.05,
+   "end": 5.55,
+   "text": "Então eu acho que o evento foi é muito bom né",
+   "words": [
+    {
+     "word": "Então",
+     "start": 1.05,
+     "end": 1.35,
+     "score": 0.9
+    },
+    {
+     "word": "eu",
+     "start": 1.47,
+     "end": 1.77,
+     "score": 0.9
+    },
+    {
+     "word": "acho",
+     "start": 1.89,
+     "end": 2.19,
+     "score": 0.9
+    },
+    {
+     "word": "que",
+     "start": 2.31,
+     "end": 2.61,
+     "score": 0.9
+    },
+    {
+     "word": "o",
+     "start": 2.73,
+     "end": 3.03,
+     "score": 0.9
+    },
+    {
+     "word": "evento",
+     "start": 3.15,
+     "end": 3.45,
+     "score": 0.9
+    },
+    {
+     "word": "foi",
+     "start": 3.57,
+     "end": 3.87,
+     "score": 0.9
+    },
+    {
+     "word": "é",
+     "start": 3.99,
+     "end": 4.29,
+     "score": 0.9
+    },
+    {
+     "word": "muito",
+     "start": 4.41,
+     "end": 4.71,
+     "score": 0.9
+    },
+    {
+     "word": "bom",
+     "start": 4.83,
+     "end": 5.13,
+     "score": 0.9
+    },
+    {
+     "word": "né",
+     "start": 5.25,
+     "end": 5.55,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 7.05,
+   "end": 10.71,
+   "text": "A gente fo a gente foi muito bem recebido",
+   "words": [
+    {
+     "word": "A",
+     "start": 7.05,
+     "end": 7.35,
+     "score": 0.9
+    },
+    {
+     "word": "gente",
+     "start": 7.47,
+     "end": 7.77,
+     "score": 0.9
+    },
+    {
+     "word": "fo",
+     "start": 7.89,
+     "end": 8.19,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 8.31,
+     "end": 8.61,
+     "score": 0.9
+    },
+    {
+     "word": "gente",
+     "start": 8.73,
+     "end": 9.03,
+     "score": 0.9
+    },
+    {
+     "word": "foi",
+     "start": 9.15,
+     "end": 9.45,
+     "score": 0.9
+    },
+    {
+     "word": "muito",
+     "start": 9.57,
+     "end": 9.87,
+     "score": 0.9
+    },
+    {
+     "word": "bem",
+     "start": 9.99,
+     "end": 10.29,
+     "score": 0.9
+    },
+    {
+     "word": "recebido",
+     "start": 10.41,
+     "end": 10.71,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 12.05,
+   "end": 14.87,
+   "text": "A gente foi muito bem recebido aqui",
+   "words": [
+    {
+     "word": "A",
+     "start": 12.05,
+     "end": 12.35,
+     "score": 0.9
+    },
+    {
+     "word": "gente",
+     "start": 12.47,
+     "end": 12.77,
+     "score": 0.9
+    },
+    {
+     "word": "foi",
+     "start": 12.89,
+     "end": 13.19,
+     "score": 0.9
+    },
+    {
+     "word": "muito",
+     "start": 13.31,
+     "end": 13.61,
+     "score": 0.9
+    },
+    {
+     "word": "bem",
+     "start": 13.73,
+     "end": 14.03,
+     "score": 0.9
+    },
+    {
+     "word": "recebido",
+     "start": 14.15,
+     "end": 14.45,
+     "score": 0.9
+    },
+    {
+     "word": "aqui",
+     "start": 14.57,
+     "end": 14.87,
+     "score": 0.9
+    }
+   ]
+  }
+ ]
+}

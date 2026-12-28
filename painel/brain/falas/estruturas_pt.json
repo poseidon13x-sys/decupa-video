@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "descricao": "Esqueletos de reserva da narrativa da fala (fala 2.0, F3). Usados por brain/falas/narrativa_ia.partes quando a IA forte não responde (ou devolve menos de 3 partes) e no modo --seco. peso_pct soma 100 em cada estrutura; o código distribui alvo × 0,95 entre as partes, com parte de pelo menos 3 s. Rótulos em MAIÚSCULAS; texto genérico, sem dado de cliente.",
+ "padrao": "institucional",
+ "estruturas": {
+  "institucional": {
+   "nome": "Institucional",
+   "partes": [
+    {"rotulo": "ABERTURA", "pergunta_guia": "O que é este encontro e por que ele importa?", "peso_pct": 20},
+    {"rotulo": "O QUE SE VIVE", "pergunta_guia": "O que as pessoas viveram e sentiram aqui?", "peso_pct": 35},
+    {"rotulo": "O QUE MUDA", "pergunta_guia": "O que muda para quem participa e para o time?", "peso_pct": 30},
+    {"rotulo": "FECHO", "pergunta_guia": "Qual é o convite ou a promessa para o futuro?", "peso_pct": 15}
+   ]
+  },
+  "casamento": {
+   "nome": "Casamento",
+   "partes": [
+    {"rotulo": "ABERTURA", "pergunta_guia": "Como essa história começou?", "peso_pct": 20},
+    {"rotulo": "A HISTÓRIA", "pergunta_guia": "O que o casal viveu até chegar aqui?", "peso_pct": 25},
+    {"rotulo": "O QUE ADMIRAM", "pergunta_guia": "O que um admira no outro?", "peso_pct": 25},
+    {"rotulo": "O GRANDE DIA", "pergunta_guia": "Como foi viver este dia com as pessoas queridas?", "peso_pct": 15},
+    {"rotulo": "FECHO", "pergunta_guia": "O que desejam para o futuro juntos?", "peso_pct": 15}
+   ]
+  },
+  "testemunho": {
+   "nome": "Testemunho",
+   "partes": [
+    {"rotulo": "ABERTURA", "pergunta_guia": "Quem está falando e de onde vem essa história?", "peso_pct": 15},
+    {"rotulo": "O ANTES", "pergunta_guia": "Como era antes, qual era o desafio?", "peso_pct": 25},
+    {"rotulo": "A VIRADA", "pergunta_guia": "O que aconteceu que mudou tudo?", "peso_pct": 25},
+    {"rotulo": "O DEPOIS", "pergunta_guia": "Como está agora, o que mudou de verdade?", "peso_pct": 20},
+    {"rotulo": "FECHO", "pergunta_guia": "O que a pessoa diria para quem está assistindo?", "peso_pct": 15}
+   ]
+  }
+ }
+}

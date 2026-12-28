@@ -1,0 +1,337 @@
+{
+ "schema": 1,
+ "n": 2,
+ "alvo_s": 10.0,
+ "tolerancia_s": 1.0,
+ "duracao_s": 9.36,
+ "dentro": true,
+ "origem_alvo": "falas",
+ "folga_s": 0.0,
+ "contexto_diretor": null,
+ "batidas_s": [],
+ "partes": [
+  {
+   "id": "p1",
+   "rotulo": "ABERTURA",
+   "papel": "abertura",
+   "alvo_s": 3.0,
+   "dur_s": 2.84,
+   "pergunta_guia": "O que é este encontro e por que ele importa?"
+  },
+  {
+   "id": "p2",
+   "rotulo": "O QUE SE VIVE",
+   "papel": "meio",
+   "alvo_s": 3.5,
+   "dur_s": 4.1,
+   "pergunta_guia": "O que as pessoas viveram e sentiram aqui?"
+  },
+  {
+   "id": "p3",
+   "rotulo": "FECHO",
+   "papel": "fecho",
+   "alvo_s": 3.0,
+   "dur_s": 2.42,
+   "pergunta_guia": "Qual é o convite ou a promessa para o futuro?"
+  }
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "parte": "p1",
+   "parte_rotulo": "ABERTURA",
+   "papel": "abertura",
+   "trecho_id": "9a88700c.91636f18.0",
+   "trechoId": "9a88700c.91636f18.0",
+   "cid": "F1",
+   "tipo": "take",
+   "src": "C0101",
+   "fonte_id": "9a88700c",
+   "in_s": 4.92,
+   "out_s": 7.76,
+   "dur_s": 2.84,
+   "runs": [
+    {
+     "in_s": 4.92,
+     "out_s": 7.76
+    }
+   ],
+   "pessoa": "Ana",
+   "pessoa_id": "9a88700c::SPEAKER_00",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0101_3_7.jpg",
+   "texto": "a gente se conheceu na faculdade, né?",
+   "palavras_fora": [
+    {
+     "i": 0,
+     "word": "Éé",
+     "start": 4.0
+    }
+   ],
+   "pausas_cortadas": [],
+   "grupos_variante": [],
+   "mostrar_pessoa": true
+  },
+  {
+   "ordem": 2,
+   "parte": "p2",
+   "parte_rotulo": "O QUE SE VIVE",
+   "papel": "meio",
+   "trecho_id": "9a88700c.48718609.0",
+   "trechoId": "9a88700c.48718609.0",
+   "cid": "F2",
+   "tipo": "take",
+   "src": "C0101",
+   "fonte_id": "9a88700c",
+   "in_s": 22.0,
+   "out_s": 26.1,
+   "dur_s": 4.1,
+   "runs": [
+    {
+     "in_s": 22.0,
+     "out_s": 26.1
+    }
+   ],
+   "pessoa": "Ana",
+   "pessoa_id": "9a88700c::SPEAKER_00",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0101_21_7.jpg",
+   "texto": "E o que eu mais admiro nele é a paciência.",
+   "palavras_fora": [],
+   "pausas_cortadas": [],
+   "grupos_variante": [
+    "lote:L2#g0",
+    "lote:L2#t0"
+   ],
+   "mostrar_pessoa": false
+  },
+  {
+   "ordem": 3,
+   "parte": "p3",
+   "parte_rotulo": "FECHO",
+   "papel": "fecho",
+   "trecho_id": "71dfcc1.bd4aa3d1.0",
+   "trechoId": "71dfcc1.bd4aa3d1.0",
+   "cid": "F4",
+   "tipo": "sem_marcador",
+   "src": "LAPELA",
+   "fonte_id": "71dfcc1",
+   "in_s": 2.24,
+   "out_s": 4.66,
+   "dur_s": 2.42,
+   "runs": [
+    {
+     "in_s": 2.24,
+     "out_s": 4.66
+    }
+   ],
+   "pessoa": "Carla",
+   "pessoa_id": "71dfcc1::SPEAKER_00",
+   "sprite": "",
+   "texto": "a gente quer agradecer a todos.",
+   "palavras_fora": [
+    {
+     "i": 0,
+     "word": "Então",
+     "start": 0.8
+    },
+    {
+     "i": 1,
+     "word": "hum",
+     "start": 1.22
+    }
+   ],
+   "pausas_cortadas": [],
+   "grupos_variante": [],
+   "mostrar_pessoa": true
+  }
+ ],
+ "mudou": [
+  "Bruno saiu",
+  "Carla entrou"
+ ],
+ "fecho": "Proposta montada com 3 falas.",
+ "sugestoes": [
+  {
+   "rotulo": "Mais emoção",
+   "pedido": "mais emoção, com as falas mais fortes"
+  },
+  {
+   "rotulo": "Trocar uma fala",
+   "pedido": "troque a fala mais fraca por outra"
+  }
+ ],
+ "dados_juiz": [
+  {
+   "trecho_id": "9a88700c.91636f18.0",
+   "cid": "F1",
+   "parte": "p1",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.85,
+   "forca": 1.4,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.15,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "71dfcc1.bd4aa3d1.0",
+   "cid": "F4",
+   "parte": "p1",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.85,
+   "forca": 1.2,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.15,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "9a88700c.91636f18.0",
+   "cid": "F1",
+   "parte": "p2",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.85,
+   "forca": 1.4,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.15,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "9a88700c.48718609.0",
+   "cid": "F2",
+   "parte": "p2",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.2,
+   "forca": 2.0,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.8,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "71dfcc1.bd4aa3d1.0",
+   "cid": "F4",
+   "parte": "p2",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.85,
+   "forca": 1.2,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.15,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "9a88700c.91636f18.0",
+   "cid": "F1",
+   "parte": "p3",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.85,
+   "forca": 1.4,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.15,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "9a88700c.48718609.0",
+   "cid": "F2",
+   "parte": "p3",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.2,
+   "forca": 2.0,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.8,
+   "fonte": "seco"
+  },
+  {
+   "trecho_id": "71dfcc1.bd4aa3d1.0",
+   "cid": "F4",
+   "parte": "p3",
+   "serve_ao_beat": 0.7,
+   "autossuficiente": 0.85,
+   "forca": 1.2,
+   "tom": "neutro",
+   "precisa_de_contexto": 0.15,
+   "fonte": "seco"
+  }
+ ],
+ "emendas": [
+  {
+   "de": "9a88700c.91636f18.0",
+   "para": "9a88700c.48718609.0",
+   "faz_sentido": 0.3,
+   "de_ref": "F1",
+   "para_ref": "F2",
+   "fonte": "seco"
+  },
+  {
+   "de": "9a88700c.48718609.0",
+   "para": "71dfcc1.bd4aa3d1.0",
+   "faz_sentido": 0.8,
+   "de_ref": "F2",
+   "para_ref": "F4",
+   "fonte": "seco"
+  }
+ ],
+ "custo_usd": 0.0,
+ "custos": [
+  {
+   "ferramenta": "falas_narrativa",
+   "modelo": "openai/gpt-6-luna",
+   "usd": 0.0,
+   "tokens": null,
+   "etapa": "pedido"
+  },
+  {
+   "ferramenta": "falas_narrativa",
+   "modelo": "anthropic/claude-opus-5.5",
+   "usd": 0.0,
+   "tokens": null,
+   "etapa": "partes"
+  },
+  {
+   "ferramenta": "falas_narrativa",
+   "modelo": "openai/gpt-6-luna",
+   "usd": 0.0,
+   "tokens": null,
+   "etapa": "candidatos"
+  },
+  {
+   "ferramenta": "falas_narrativa",
+   "modelo": "anthropic/claude-opus-5.5",
+   "usd": 0.0,
+   "tokens": null,
+   "etapa": "criticar"
+  }
+ ],
+ "modelos_usados": {
+  "grosso": "openai/gpt-6-luna",
+  "forte": "anthropic/claude-opus-5.5",
+  "juiz": "typesafe/jev-1.13"
+ },
+ "avisos": [],
+ "texto_md": "### ABERTURA\n- «a gente se conheceu na faculdade, né?» [Ana · C0101 0:04 · 2,8 s](fala:9a88700c.91636f18.0)\n\n### O QUE SE VIVE\n- «E o que eu mais admiro nele é a paciência.» [Ana · C0101 0:22 · 4,1 s](fala:9a88700c.48718609.0)\n\n### FECHO\n- «a gente quer agradecer a todos.» [Carla · LAPELA 0:02 · 2,4 s](fala:71dfcc1.bd4aa3d1.0)",
+ "narrativa": "narrativa-exemplo",
+ "criadoEm": "2026-09-25T07:00:17",
+ "pedido": "tira o Bruno",
+ "seed": 0,
+ "perfil": "natural",
+ "fonte_partes": "seco",
+ "pedido_aplicado": {
+  "estados_extra": {},
+  "alvo_s": null,
+  "tom": null,
+  "pessoa_abre": null,
+  "pessoa_fecha": null,
+  "pessoas_fora": [
+   "590e8ab0::SPEAKER_01"
+  ]
+ },
+ "trocas": [],
+ "problemas": [],
+ "obrigatorios_dentro": [],
+ "faltaram_obrigatorios": [],
+ "pendencias": [
+  "batidas_s do Diretor ainda não guiam o corte (só ecoadas na proposta)"
+ ],
+ "validacao": {
+  "ok": true,
+  "erros_descartados": [],
+  "avisos": []
+ },
+ "ids_descartados": 0
+}

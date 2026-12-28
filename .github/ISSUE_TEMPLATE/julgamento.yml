@@ -1,0 +1,14 @@
+name: Take mal julgado
+description: Um take bom foi para o lixo, ou um ruim virou ouro
+labels: [calibragem]
+body:
+  - type: dropdown
+    attributes: {label: O que ele errou, options: [Take bom no lixo ou na dúvida, Take ruim no ouro, In ou out no lugar errado]}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Como era o movimento da câmera, placeholder: "Travelling lateral com gimbal, 5 segundos, um tranco leve no fim"}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Nota e motivo que apareceram, placeholder: "-1,8 · desfocado"}
+  - type: input
+    attributes: {label: Tipo de trabalho e câmera, placeholder: "Casamento, 59,94p, 4K"}

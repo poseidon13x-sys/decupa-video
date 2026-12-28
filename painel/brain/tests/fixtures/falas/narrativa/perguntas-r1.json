@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "rodada": 1,
+ "fim": false,
+ "questions": [
+  {
+   "id": "duracao",
+   "header": "Duração",
+   "question": "Quanto tempo de fala você quer?",
+   "multi_select": false,
+   "options": [
+    {
+     "label": "10 s",
+     "valor_s": 10.0
+    },
+    {
+     "label": "15 s",
+     "valor_s": 15.0
+    },
+    {
+     "label": "25 s",
+     "valor_s": 25.0,
+     "description": "cabe no material (27,8 s de fala útil)"
+    }
+   ],
+   "decida_por_mim": true,
+   "origem": "codigo"
+  },
+  {
+   "id": "uso",
+   "header": "Destino",
+   "question": "Pra onde vai o vídeo?",
+   "multi_select": false,
+   "options": [
+    {
+     "label": "Institucional interno",
+     "valor": "institucional"
+    },
+    {
+     "label": "Redes sociais (Reels, LinkedIn)",
+     "valor": "redes"
+    },
+    {
+     "label": "Telão do evento",
+     "valor": "telao"
+    }
+   ],
+   "decida_por_mim": true,
+   "origem": "codigo"
+  },
+  {
+   "id": "quem_escolhe",
+   "header": "Falas",
+   "question": "Quem escolhe as falas? Você pode marcar nos cards embaixo (★ obrigatória · ✕ fora) ou deixar comigo.",
+   "multi_select": false,
+   "options": [
+    {
+     "label": "Proponha com as 5 fortes",
+     "valor": "fortes"
+    },
+    {
+     "label": "Só as que eu marcar",
+     "valor": "so_marcadas"
+    },
+    {
+     "label": "Marco algumas e você completa",
+     "valor": "completar"
+    }
+   ],
+   "decida_por_mim": true,
+   "origem": "codigo"
+  }
+ ],
+ "descartados": {},
+ "ok": true,
+ "estado": "pronto",
+ "motivo": "",
+ "fonte": "codigo",
+ "custo_usd": 0,
+ "custos": [],
+ "tokens": {
+  "entrada": 0,
+  "saida": 0,
+  "raciocinio": 0
+ },
+ "modelos_usados": {},
+ "avisos": [],
+ "criadoEm": "2026-09-25T07:00:17",
+ "narrativa": "narrativa-exemplo",
+ "alvo_externo": false
+}

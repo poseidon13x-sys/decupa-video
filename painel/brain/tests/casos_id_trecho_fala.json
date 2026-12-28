@@ -1,0 +1,226 @@
+{
+ "casos": [
+  {
+   "nome": "acento_caixa",
+   "original": "G:/evento exemplo/1/C0001.MP4",
+   "texto": "Olá, tudo bem?",
+   "ordinal": 0,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "ec4a15b1",
+   "esperado_id": "e63bfa24.ec4a15b1.0",
+   "texto_normalizado": "ola tudo bem"
+  },
+  {
+   "nome": "mesmo_sem_acento",
+   "original": "G:/evento exemplo/1/C0001.MP4",
+   "texto": "ola tudo bem",
+   "ordinal": 0,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "ec4a15b1",
+   "esperado_id": "e63bfa24.ec4a15b1.0",
+   "texto_normalizado": "ola tudo bem"
+  },
+  {
+   "nome": "pontuacao_e_espacos",
+   "original": "G:/evento exemplo/1/C0001.MP4",
+   "texto": "  É a   realização... de um sonho!!  ",
+   "ordinal": 0,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "f9919c40",
+   "esperado_id": "e63bfa24.f9919c40.0",
+   "texto_normalizado": "e a realizacao de um sonho"
+  },
+  {
+   "nome": "barra_invertida",
+   "original": "G:\\evento exemplo\\1\\C0001.MP4",
+   "texto": "É a realização de um sonho",
+   "ordinal": 0,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "f9919c40",
+   "esperado_id": "e63bfa24.f9919c40.0",
+   "texto_normalizado": "e a realizacao de um sonho"
+  },
+  {
+   "nome": "caixa_do_caminho",
+   "original": "g:/EVENTO EXEMPLO/1/c0001.mp4",
+   "texto": "É a realização de um sonho",
+   "ordinal": 0,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "f9919c40",
+   "esperado_id": "e63bfa24.f9919c40.0",
+   "texto_normalizado": "e a realizacao de um sonho"
+  },
+  {
+   "nome": "barra_dupla_no_meio",
+   "original": "G:/evento exemplo//1/C0001.MP4",
+   "texto": "É a realização de um sonho",
+   "ordinal": 0,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "f9919c40",
+   "esperado_id": "e63bfa24.f9919c40.0",
+   "texto_normalizado": "e a realizacao de um sonho"
+  },
+  {
+   "nome": "unc",
+   "original": "\\\\servidor\\brutos\\C0002.MP4",
+   "texto": "obrigado",
+   "ordinal": 0,
+   "esperado_fonte": "dd98dfb6",
+   "esperado_hash": "aeea89a8",
+   "esperado_id": "dd98dfb6.aeea89a8.0",
+   "texto_normalizado": "obrigado"
+  },
+  {
+   "nome": "unc_barra_normal",
+   "original": "//servidor/brutos/C0002.MP4",
+   "texto": "obrigado",
+   "ordinal": 0,
+   "esperado_fonte": "dd98dfb6",
+   "esperado_hash": "aeea89a8",
+   "esperado_id": "dd98dfb6.aeea89a8.0",
+   "texto_normalizado": "obrigado"
+  },
+  {
+   "nome": "texto_vazio",
+   "original": "G:/x/C0003.MP4",
+   "texto": "",
+   "ordinal": 0,
+   "esperado_fonte": "6a63e7d",
+   "esperado_hash": "811c9dc5",
+   "esperado_id": "6a63e7d.811c9dc5.0",
+   "texto_normalizado": ""
+  },
+  {
+   "nome": "segundo_obrigado",
+   "original": "G:/evento exemplo/1/C0001.MP4",
+   "texto": "Obrigado.",
+   "ordinal": 1,
+   "esperado_fonte": "e63bfa24",
+   "esperado_hash": "aeea89a8",
+   "esperado_id": "e63bfa24.aeea89a8.1",
+   "texto_normalizado": "obrigado"
+  },
+  {
+   "nome": "cedilha_e_til",
+   "original": "G:/x/C0004.MOV",
+   "texto": "Ação não é coração",
+   "ordinal": 0,
+   "esperado_fonte": "a2016551",
+   "esperado_hash": "8ca1f754",
+   "esperado_id": "a2016551.8ca1f754.0",
+   "texto_normalizado": "acao nao e coracao"
+  },
+  {
+   "nome": "numeros",
+   "original": "G:/x/C0004.MOV",
+   "texto": "R$247 por mês, 3x",
+   "ordinal": 0,
+   "esperado_fonte": "a2016551",
+   "esperado_hash": "a72324c7",
+   "esperado_id": "a2016551.a72324c7.0",
+   "texto_normalizado": "r 247 por mes 3x"
+  },
+  {
+   "nome": "emoji",
+   "original": "G:/x/C0005.MOV",
+   "texto": "valeu 🙏 demais",
+   "ordinal": 0,
+   "esperado_fonte": "30045d6a",
+   "esperado_hash": "46efb7b3",
+   "esperado_id": "30045d6a.46efb7b3.0",
+   "texto_normalizado": "valeu demais"
+  },
+  {
+   "nome": "so_audio",
+   "original": "F:/narra/ABERTURA.wav",
+   "texto": "narração de abertura",
+   "ordinal": 0,
+   "esperado_fonte": "c222351",
+   "esperado_hash": "5c0541d7",
+   "esperado_id": "c222351.5c0541d7.0",
+   "texto_normalizado": "narracao de abertura"
+  }
+ ],
+ "fnv1a32": [
+  {
+   "s": "",
+   "esperado": "811c9dc5"
+  },
+  {
+   "s": "a",
+   "esperado": "e40c292c"
+  },
+  {
+   "s": "abc",
+   "esperado": "1a47e90b"
+  },
+  {
+   "s": "Olá",
+   "esperado": "a4b897d5"
+  },
+  {
+   "s": "G:/evento exemplo/1/C0001.MP4",
+   "esperado": "39a4fb24"
+  },
+  {
+   "s": "é a realizacao de um sonho",
+   "esperado": "3a66efac"
+  },
+  {
+   "s": "🙏",
+   "esperado": "8a315e65"
+  },
+  {
+   "s": "ção",
+   "esperado": "e87a58b0"
+  },
+  {
+   "s": "\\\\unc\\x",
+   "esperado": "f6e39fa7"
+  },
+  {
+   "s": "0123456789",
+   "esperado": "f9808ff2"
+  },
+  {
+   "s": "the quick brown fox",
+   "esperado": "338f85c2"
+  },
+  {
+   "s": "ÀÉÎÕÜ",
+   "esperado": "2931080d"
+  },
+  {
+   "s": "ß",
+   "esperado": "5a0b4fee"
+  },
+  {
+   "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "esperado": "b3e4b6e5"
+  },
+  {
+   "s": "linha\nquebrada",
+   "esperado": "429221b4"
+  },
+  {
+   "s": "tab\tulado",
+   "esperado": "a625eac4"
+  },
+  {
+   "s": "espaço  duplo",
+   "esperado": "b35c92ac"
+  },
+  {
+   "s": "ponto.final.",
+   "esperado": "85585d15"
+  },
+  {
+   "s": "R$247",
+   "esperado": "6c1f36e6"
+  },
+  {
+   "s": "SPEAKER_00",
+   "esperado": "18d6b8bf"
+  }
+ ]
+}

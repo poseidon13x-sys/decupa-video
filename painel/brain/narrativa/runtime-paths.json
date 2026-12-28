@@ -1,0 +1,20 @@
+{
+  "schema": "decupa.video/narrativa-runtime-paths/v1",
+  "doc": "Candidatos em ordem: o 1o que existir vence, o ULTIMO e o que se relata como faltando. 'relative' e relativo ao projectRoot; com 'base' (localappdata|home) passa a ser relativo a essa pasta fora do repo (dev-install). Leitores: extension-vibe/js/v4/config.js e brain/narrativa/runtime.py.",
+  "platforms": {
+    "darwin": [
+      { "id": "remoto", "relative": "../narrativa/current/narrativa/bin/python3" },
+      { "id": "local", "relative": ".venv-narrativa/bin/python" }
+    ],
+    "linux": [
+      { "id": "remoto", "relative": "../narrativa/current/narrativa/bin/python3" },
+      { "id": "local", "relative": ".venv-narrativa/bin/python" }
+    ],
+    "win32": [
+      { "id": "remoto", "relative": "../narrativa/current/narrativa/Scripts/python.exe" },
+      { "id": "instalado-remoto", "base": "localappdata", "relative": "DECUPA.VIDEO/narrativa/current/narrativa/Scripts/python.exe" },
+      { "id": "instalado-local", "base": "localappdata", "relative": "DECUPA.VIDEO/current/.venv-narrativa/Scripts/python.exe" },
+      { "id": "local", "relative": ".venv-narrativa/Scripts/python.exe" }
+    ]
+  }
+}

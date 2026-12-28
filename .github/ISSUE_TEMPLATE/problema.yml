@@ -1,0 +1,14 @@
+name: Algo não funcionou
+description: Erro na instalação, no painel ou na decupagem
+labels: [problema]
+body:
+  - type: textarea
+    attributes: {label: O que aconteceu, description: "O que você fez, o que esperava e o que apareceu. Um print ajuda, sem material de cliente nem chaves."}
+    validations: {required: true}
+  - type: dropdown
+    attributes: {label: Sistema, options: [Windows, Mac]}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Versão do Premiere, placeholder: "2026 (26.2)"}
+  - type: textarea
+    attributes: {label: Conferência da instalação, description: "Peça ao seu agente para rodar o conferidor (passo B5 do INSTALAR.md) e cole o resultado."}

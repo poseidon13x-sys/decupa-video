@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "vaos": [
+  {
+   "start": 41.0,
+   "end": 41.1,
+   "classe": "micro"
+  },
+  {
+   "start": 45.0,
+   "end": 45.6,
+   "classe": "respiro"
+  },
+  {
+   "start": 48.0,
+   "end": 49.5,
+   "classe": "pausa_longa"
+  },
+  {
+   "start": 55.0,
+   "end": 56.0,
+   "classe": "respiro"
+  }
+ ]
+}

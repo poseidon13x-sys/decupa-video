@@ -1,0 +1,14 @@
+{
+ "versao": 1,
+ "identidade": {
+  "id": "teste-falas",
+  "donoNome": "teste 2"
+ },
+ "decupagens": {
+  "fala": "DECUPADO_FALA_manifest.json",
+  "movimento": "ACERVO_noivos_manifest.json"
+ },
+ "acervos": {
+  "noivos": "ACERVO_noivos_manifest.json"
+ }
+}

@@ -1,0 +1,18 @@
+# Dependências da NARRATIVA (fala/transcrição por IA) — vão numa venv separada
+# (.venv-narrativa), NÃO na do cérebro principal. São pesadas (vários GB).
+# Os modelos em si (WhisperX, pyannote) baixam sozinhos no 1º uso, com cache.
+#
+# Diarização (separar quem fala) precisa de um token grátis do HuggingFace
+# no .env  ->  HF_TOKEN=hf_xxx   (veja o tutorial). Sem token, ela é pulada.
+
+# O release usa o lock completo com hashes em brain/locks/windows-x64-narrativa.txt.
+# Estes pins são a entrada humana mínima e nunca autorizam resolução flutuante.
+torch==2.13.0
+torchaudio==2.11.0
+torchvision==0.28.0
+whisperx==3.8.6
+pyannote.audio==4.0.7
+huggingface-hub==1.27.0
+silero-vad==6.2.1
+soundfile==0.14.0
+numpy==2.5.2

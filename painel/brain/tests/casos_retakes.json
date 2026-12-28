@@ -1,0 +1,196 @@
+{
+ "schema": 1,
+ "descricao": "Casos de variantes/retakes (fala 2.0, F4) para brain/falas/variantes.py. Frases inventadas em pt-BR, nenhum dado de cliente. Sintaxe da fala igual à de casos_vicios_pt.json: «|x» = vão de x s antes da próxima palavra, «~d» = duração, «@F» = falante, e «%s» = score do ASR (padrão 0.9); «falante» no take = falante padrão das palavras sem «@». Cada take vira um take do manifesto (src, palavras); a limpeza (perfil natural) roda antes, como no pipeline, a não ser que o caso diga «limpeza»: false. Unidades são referidas por «t:k» (take : índice da unidade). tipo «manifesto» roda aplicar_no_manifesto e confere grupos, escolhidas, critério, talvez e marcas de reinício; tipo «escolher» monta o grupo dado e chama escolher().",
+ "casos": [
+  {
+   "id": "prefixo_abandonado",
+   "descricao": "Começa a frase, larga no meio (termina em «em») e recomeça inteira: a segunda fica, a primeira vira reinício.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0001", "fala": "A gente começou a empresa em |0.9 A gente começou a empresa em dois mil e dez, com três pessoas."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"], "reinicio": ["0:0"], "motivos": {"0:0|0:1": "recomeco"}}
+  },
+  {
+   "id": "prefixo_abandonado_sem_pontuacao",
+   "descricao": "A tentativa abandonada não fecha com pontuação (parou pra pensar) e recomeça com os mesmos 3 tokens.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0001", "fala": "Quando eu cheguei aqui |1.2 Quando eu cheguei aqui na fábrica era tudo mato, não tinha nem asfalto."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"], "reinicio": ["0:0"]}
+  },
+  {
+   "id": "tres_tentativas",
+   "descricao": "Três tentativas encadeadas da mesma frase; só a última está completa.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0002", "fala": "Nosso maior desafio foi |1.0 Nosso maior desafio foi a logística |1.1 Nosso maior desafio foi a logística do evento, trazer tudo de São Paulo."}],
+   "espera": {"unidades": [3], "grupos": [["0:0", "0:1", "0:2"]], "escolhidas": ["0:2"], "reinicio": ["0:0", "0:1"]}
+  },
+  {
+   "id": "reticencias_nao_fecham",
+   "descricao": "A primeira tentativa morre em reticências (a voz some): não conta como frase fechada, então a proteção contra lista não vale e o recomeço agrupa.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0002", "fala": "Olha como foi mais uma festa... |1.0 Olha como foi mais uma grande festa da nossa equipe."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"], "reinicio": ["0:0"], "motivos": {"0:0|0:1": "recomeco"}}
+  },
+  {
+   "id": "lista_apoio_nao_e_retake",
+   "descricao": "Lista anafórica: três frases completas com o mesmo começo e fins diferentes. Nenhuma é retake.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0003", "fala": "A gente teve muito apoio da família. |0.7 A gente teve muito apoio dos amigos. |0.7 A gente teve muito apoio da comunidade."}],
+   "espera": {"unidades": [3], "grupos": [], "sem_reinicio": ["0:0", "0:1", "0:2"], "talvez": {}}
+  },
+  {
+   "id": "lista_eu_acho_que_nao_e_retake",
+   "descricao": "Duas opiniões diferentes que começam igual («eu acho que»): lista, não retake, e nem vira «talvez».",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0003", "fala": "Eu acho que o evento foi muito bem organizado. |0.8 Eu acho que a equipe foi muito dedicada."}],
+   "espera": {"unidades": [2], "grupos": [], "talvez": {}}
+  },
+  {
+   "id": "lista_aprendi",
+   "descricao": "Paralelismo curto «eu aprendi a …» repetido três vezes: aprendizados diferentes.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0004", "fala": "Eu aprendi a ouvir o cliente. |0.6 Eu aprendi a errar rápido. |0.6 Eu aprendi a confiar na equipe."}],
+   "espera": {"unidades": [3], "grupos": [], "talvez": {}}
+  },
+  {
+   "id": "dois_completos_mais_fluente",
+   "descricao": "Duas versões completas; a primeira é limpa, a segunda tropeça (ééé, «das, das», hum, pausas curtas — abaixo de 0,45 s, senão a frase se parte em unidades). Fica a mais fluente mesmo sendo a primeira.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0005", "fala": "A nossa missão é cuidar das pessoas que trabalham com a gente. |1.0 A nossa missão é |0.35 ééé~0.6 |0.4 cuidar das, |0.3 das pessoas que, |0.4 hum~0.4 |0.3 trabalham com a gente."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:0"], "criterios": {"0:0": "score"}, "reinicio": ["0:1"]}
+  },
+  {
+   "id": "empate_vence_ultima",
+   "descricao": "Duas versões iguais; a primeira com o ASR um pouco mais seguro. A diferença fica abaixo de 0,05 e, sem juiz, vale a última.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0006", "fala": "O%0.99 evento%0.99 foi%0.99 um%0.99 sucesso%0.99 absoluto.%0.99 |1.2 O%0.62 evento%0.62 foi%0.62 um%0.62 sucesso%0.62 absoluto.%0.62"}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"], "criterios": {"0:1": "ultima"}, "reinicio": ["0:0"]}
+  },
+  {
+   "id": "iguais_sem_empate_a_ultima_por_nota",
+   "descricao": "Duas versões idênticas em tudo: a posição no tempo (peso 0,10) decide pela nota, sem empate.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0006", "fala": "Foi o dia mais feliz da minha vida. |1.0 Foi o dia mais feliz da minha vida."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"], "criterios": {"0:1": "score"}, "reinicio": ["0:0"]}
+  },
+  {
+   "id": "pista_desculpa",
+   "descricao": "Reformula a frase depois de «Desculpa, vou de novo.»: a similaridade é cinzenta (≈ 0,70), mas a pista entre as duas baixa o limiar para 0,55.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0007", "fala": "Pra mim, o que marcou foi a emoção dos formandos. |0.8 Desculpa, vou de novo. |0.9 O que mais marcou foi a emoção dos formandos."}],
+   "espera": {"unidades": [3], "grupos": [["0:0", "0:2"]], "escolhidas": ["0:2"], "reinicio": ["0:0"], "motivos": {"0:0|0:2": "pista"}, "papeis": {"0:1": "unica"}}
+  },
+  {
+   "id": "cinzenta_sem_pista_vira_talvez",
+   "descricao": "O mesmo par sem pista e sem juiz: não agrupa, só anota talvez_variante_de na segunda.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0007", "fala": "Pra mim, o que marcou foi a emoção dos formandos. |0.9 O que mais marcou foi a emoção dos formandos."}],
+   "espera": {"unidades": [2], "grupos": [], "talvez": {"0:1": "0:0"}, "sem_reinicio": ["0:0", "0:1"]}
+  },
+  {
+   "id": "callback_3min_nao_agrupa",
+   "descricao": "A pessoa retoma a mesma frase 3 minutos depois, no mesmo take (fala contínua). É callback, não retake: fora da janela de 60 s.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0008", "fala": "O mais importante pra mim é a família. |190 O mais importante pra mim é a família."}],
+   "espera": {"unidades": [2], "grupos": [], "talvez": {}}
+  },
+  {
+   "id": "callback_entre_takes_longe",
+   "descricao": "A mesma frase em dois takes do mesmo arquivo com 3 minutos entre eles: não agrupa.",
+   "tipo": "manifesto",
+   "takes": [
+    {"src": "C0008", "inicio": 10.0, "fala": "A gente abriu a primeira loja em mil novecentos e noventa."},
+    {"src": "C0008", "inicio": 200.0, "fala": "A gente abriu a primeira loja em mil novecentos e noventa."}
+   ],
+   "espera": {"unidades": [1, 1], "grupos": []}
+  },
+  {
+   "id": "incompleta_nao_vence_mesmo_sendo_ultima",
+   "descricao": "A última tentativa foi cortada pela gravação («… na fábrica de»): incompleta nunca vence a completa.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0009", "fala": "O meu pai trabalhava na fábrica de tecidos. |1.0 O meu pai trabalhava na fábrica de"}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:0"], "reinicio": ["0:1"], "vetos": {"0:1": "incompleta"}}
+  },
+  {
+   "id": "extensao_nao_e_lista",
+   "descricao": "A segunda versão é a primeira com um complemento no fim: extensão, não lista.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0010", "fala": "A formatura é o momento mais bonito do ano. |1.0 A formatura é o momento mais bonito do ano pra nós."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"], "reinicio": ["0:0"]}
+  },
+  {
+   "id": "reformulada_mesmo_fim",
+   "descricao": "Troca uma palavra no meio e mantém o fim («minha vida» → «nossa vida»): retake, não lista.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0010", "fala": "Foi o dia mais feliz da minha vida. |1.0 Foi o dia mais feliz da nossa vida."}],
+   "espera": {"unidades": [2], "grupos": [["0:0", "0:1"]], "escolhidas": ["0:1"]}
+  },
+  {
+   "id": "frases_diferentes_nao_agrupam",
+   "descricao": "Duas frases seguidas sobre coisas diferentes: similaridade baixa, nada acontece.",
+   "tipo": "manifesto",
+   "takes": [{"src": "C0011", "fala": "Esse projeto mudou a nossa forma de trabalhar. |0.8 Hoje a gente atende mais de cem clientes por mês."}],
+   "espera": {"unidades": [2], "grupos": [], "talvez": {}, "papeis": {"0:0": "unica", "0:1": "unica"}}
+  },
+  {
+   "id": "retake_entre_takes_mesma_fonte",
+   "descricao": "O take acaba numa versão e o seguinte, 12 s depois no mesmo arquivo, começa com a versão estendida. Agrupa entre takes; como moram em takes diferentes, ninguém ganha marca de reinício.",
+   "tipo": "manifesto",
+   "takes": [
+    {"src": "C0012", "inicio": 5.0, "fala": "Obrigado a todos que vieram hoje. |0.8 A empresa faz trinta anos este ano."},
+    {"src": "C0012", "inicio": 22.0, "fala": "A empresa faz trinta anos este ano, com vocês. |0.8 Um brinde a todos nós."}
+   ],
+   "espera": {"unidades": [2, 2], "grupos": [["0:1", "1:0"]], "escolhidas": ["1:0"], "sem_reinicio": ["0:1"]}
+  },
+  {
+   "id": "retake_entre_arquivos",
+   "descricao": "A câmera parou no meio da frase e reiniciou em outro arquivo, onde a frase sai inteira. Com entre_arquivos ligado agrupa, e a do arquivo seguinte (ordem do manifesto) vence.",
+   "tipo": "manifesto",
+   "opcoes": {"entre_arquivos": true},
+   "takes": [
+    {"src": "C0013", "inicio": 40.0, "fala": "O que eu mais gosto aqui é o clima entre a equipe."},
+    {"src": "C0014", "inicio": 1.0, "fala": "O que eu mais gosto aqui é o clima entre a equipe. |0.9 Todo mundo se ajuda."}
+   ],
+   "espera": {"unidades": [1, 2], "grupos": [["0:0", "1:0"]], "escolhidas": ["1:0"], "sem_reinicio": ["0:0"]}
+  },
+  {
+   "id": "retake_entre_arquivos_desligado",
+   "descricao": "O mesmo par sem entre_arquivos (padrão, por causa de multicâmera): não agrupa.",
+   "tipo": "manifesto",
+   "takes": [
+    {"src": "C0013", "inicio": 40.0, "fala": "O que eu mais gosto aqui é o clima entre a equipe."},
+    {"src": "C0014", "inicio": 1.0, "fala": "O que eu mais gosto aqui é o clima entre a equipe. |0.9 Todo mundo se ajuda."}
+   ],
+   "espera": {"unidades": [1, 2], "grupos": []}
+  },
+  {
+   "id": "entrevistador_pede_de_novo",
+   "descricao": "A entrevistada fala, o entrevistador (outra voz) pede de novo e ela repete. A fala do entrevistador nunca entra no grupo.",
+   "tipo": "manifesto",
+   "limpeza": false,
+   "takes": [{"src": "C0015", "falante": "A", "fala": "O evento começou às oito da noite e foi até as quatro. |0.8 Mais@B uma@B vez,@B por@B favor.@B |0.8 O evento começou às oito da noite e foi até as quatro."}],
+   "espera": {"unidades": [3], "grupos": [["0:0", "0:2"]], "escolhidas": ["0:2"], "papeis": {"0:1": "unica"}}
+  },
+  {
+   "id": "pau_uma_palavra_nunca_vence",
+   "descricao": "Grupo dado (ex.: agrupado pelo modelo): «Pau!» de 1 palavra, fluente e por último, contra a versão completa. A de 1 palavra nunca vence quando há alternativa.",
+   "tipo": "escolher",
+   "takes": [
+    {"src": "C0016", "inicio": 3.0, "fala": "Esse evento foi pau, |0.3 pau%0.7 mesmo,%0.7 do%0.7 começo%0.7 ao%0.7 fim.%0.7"},
+    {"src": "C0016", "inicio": 20.0, "fala": "Pau!"}
+   ],
+   "grupo": ["0:0", "1:0"],
+   "espera": {"escolhida": "0:0", "vetos": {"1:0": "uma_palavra"}}
+  },
+  {
+   "id": "escolher_fontes_diferentes_ordem_do_manifesto",
+   "descricao": "Duas versões idênticas em arquivos diferentes, o segundo com tempo de fonte MENOR: vale a ordem do manifesto, não o in.",
+   "tipo": "escolher",
+   "takes": [
+    {"src": "C0020", "inicio": 300.0, "fala": "Nosso time é a nossa maior força."},
+    {"src": "C0021", "inicio": 2.0, "fala": "Nosso time é a nossa maior força."}
+   ],
+   "grupo": ["0:0", "1:0"],
+   "espera": {"escolhida": "1:0", "criterio": "score"}
+  }
+ ]
+}

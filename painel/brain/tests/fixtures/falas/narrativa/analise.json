@@ -1,0 +1,219 @@
+{
+ "schema": 1,
+ "pessoas": [
+  {
+   "pessoaId": "9a88700c::SPEAKER_00",
+   "ref": "P1",
+   "nome": "Ana",
+   "nome_fonte": "livro",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0101_21_7.jpg",
+   "fontes": [
+    "9a88700c"
+   ],
+   "util_s": 15.7,
+   "n_trechos": 3,
+   "voz_fora": false
+  },
+  {
+   "pessoaId": "590e8ab0::SPEAKER_01",
+   "ref": "P2",
+   "nome": "Bruno",
+   "nome_fonte": "livro",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0102_11_7.jpg",
+   "fontes": [
+    "590e8ab0"
+   ],
+   "util_s": 7.5,
+   "n_trechos": 2,
+   "voz_fora": false
+  },
+  {
+   "pessoaId": "71dfcc1::SPEAKER_00",
+   "ref": "P3",
+   "nome": "Carla",
+   "nome_fonte": "livro",
+   "sprite": "",
+   "fontes": [
+    "71dfcc1"
+   ],
+   "util_s": 4.6,
+   "n_trechos": 1,
+   "voz_fora": false
+  }
+ ],
+ "minutagem_util_s": 27.8,
+ "temas": [
+  {
+   "tema": "admiro",
+   "trechoIds": [
+    "9a88700c.beae625d.0",
+    "9a88700c.48718609.0"
+   ]
+  },
+  {
+   "tema": "paciência",
+   "trechoIds": [
+    "9a88700c.beae625d.0",
+    "9a88700c.48718609.0"
+   ]
+  }
+ ],
+ "fortes": [
+  "590e8ab0.f3beef20.0",
+  "9a88700c.48718609.0",
+  "9a88700c.91636f18.0",
+  "590e8ab0.46d0b03d.0",
+  "71dfcc1.bd4aa3d1.0"
+ ],
+ "fortes_ia": [
+  "590e8ab0.f3beef20.0",
+  "9a88700c.48718609.0",
+  "9a88700c.91636f18.0",
+  "590e8ab0.46d0b03d.0",
+  "71dfcc1.bd4aa3d1.0"
+ ],
+ "fora_n": 0,
+ "tom": "neutro",
+ "tipo_sugerido": "institucional",
+ "n_trechos": 6,
+ "digesto": "MATERIAL COMPLETO — 6 falas de 3 pessoas.\nPESSOAS (rótulo = nome no livro):\nP1 = Ana\nP2 = Bruno\nP3 = Carla\nFALAS (rótulo | pessoa | duração | situação | fala):\nF1 | P1 | 4,5 s | boa | \"Éé a gente se conheceu na faculdade, né?\"\nF2 | P1 | 6,5 s | outra versão (retake) | \"E o que eu mais eu mais admiro nele é a paci- a paciência\"\nF3 | P1 | 4,8 s | boa | \"E o que eu mais admiro nele é a paciência.\"\nF4 | P2 | 3,9 s | boa | \"Tipo assim, ela sempre foi muito decidida.\"\nF5 | P2 | 3,5 s | boa | \"Sabe, eu nunca vi os dois brigarem.\"\nF6 | P3 | 4,6 s | boa | \"Então hum a gente quer agradecer a todos.\"",
+ "rotulos": {
+  "F1": "9a88700c.91636f18.0",
+  "F2": "9a88700c.beae625d.0",
+  "F3": "9a88700c.48718609.0",
+  "F4": "590e8ab0.46d0b03d.0",
+  "F5": "590e8ab0.f3beef20.0",
+  "F6": "71dfcc1.bd4aa3d1.0"
+ },
+ "pessoas_rotulos": {
+  "P1": "9a88700c::SPEAKER_00",
+  "P2": "590e8ab0::SPEAKER_01",
+  "P3": "71dfcc1::SPEAKER_00"
+ },
+ "itens": [
+  {
+   "ref": "F1",
+   "trecho_id": "9a88700c.91636f18.0",
+   "pessoa_ref": "P1",
+   "pessoa_id": "9a88700c::SPEAKER_00",
+   "pessoa": "Ana",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0101_3_7.jpg",
+   "dur_s": 4.46,
+   "texto": "Éé a gente se conheceu na faculdade, né?",
+   "pilha": "ouro",
+   "score_h": 82,
+   "voz_fora": false,
+   "fonte_id": "9a88700c",
+   "arquivo": "C0101.MP4",
+   "util": true
+  },
+  {
+   "ref": "F2",
+   "trecho_id": "9a88700c.beae625d.0",
+   "pessoa_ref": "P1",
+   "pessoa_id": "9a88700c::SPEAKER_00",
+   "pessoa": "Ana",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0101_13_7.jpg",
+   "dur_s": 6.48,
+   "texto": "E o que eu mais eu mais admiro nele é a paci- a paciência",
+   "pilha": "variacao",
+   "score_h": 41,
+   "voz_fora": false,
+   "fonte_id": "9a88700c",
+   "arquivo": "C0101.MP4",
+   "util": true
+  },
+  {
+   "ref": "F3",
+   "trecho_id": "9a88700c.48718609.0",
+   "pessoa_ref": "P1",
+   "pessoa_id": "9a88700c::SPEAKER_00",
+   "pessoa": "Ana",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0101_21_7.jpg",
+   "dur_s": 4.8,
+   "texto": "E o que eu mais admiro nele é a paciência.",
+   "pilha": "ouro",
+   "score_h": 94,
+   "voz_fora": false,
+   "fonte_id": "9a88700c",
+   "arquivo": "C0101.MP4",
+   "util": true
+  },
+  {
+   "ref": "F4",
+   "trecho_id": "590e8ab0.46d0b03d.0",
+   "pessoa_ref": "P2",
+   "pessoa_id": "590e8ab0::SPEAKER_01",
+   "pessoa": "Bruno",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0102_2_7.jpg",
+   "dur_s": 3.94,
+   "texto": "Tipo assim, ela sempre foi muito decidida.",
+   "pilha": "ouro",
+   "score_h": 82,
+   "voz_fora": false,
+   "fonte_id": "590e8ab0",
+   "arquivo": "C0102.MP4",
+   "util": true
+  },
+  {
+   "ref": "F5",
+   "trecho_id": "590e8ab0.f3beef20.0",
+   "pessoa_ref": "P2",
+   "pessoa_id": "590e8ab0::SPEAKER_01",
+   "pessoa": "Bruno",
+   "sprite": "C:/PROJETO_EXEMPLO/lotes/L2/sprites/fala/C0102_11_7.jpg",
+   "dur_s": 3.54,
+   "texto": "Sabe, eu nunca vi os dois brigarem.",
+   "pilha": "ouro",
+   "score_h": 98,
+   "voz_fora": false,
+   "fonte_id": "590e8ab0",
+   "arquivo": "C0102.MP4",
+   "util": true
+  },
+  {
+   "ref": "F6",
+   "trecho_id": "71dfcc1.bd4aa3d1.0",
+   "pessoa_ref": "P3",
+   "pessoa_id": "71dfcc1::SPEAKER_00",
+   "pessoa": "Carla",
+   "sprite": "",
+   "dur_s": 4.56,
+   "texto": "Então hum a gente quer agradecer a todos.",
+   "pilha": "ouro",
+   "score_h": 82,
+   "voz_fora": false,
+   "fonte_id": "71dfcc1",
+   "arquivo": "LAPELA.wav",
+   "util": true
+  }
+ ],
+ "descartados": {},
+ "ok": true,
+ "estado": "pronto",
+ "motivo": "",
+ "fonte": "seco",
+ "custo_usd": 0.0,
+ "custos": [
+  {
+   "ferramenta": "falas_narrativa",
+   "modelo": "openai/gpt-6-luna",
+   "usd": 0.0,
+   "tokens": null,
+   "etapa": "analisar"
+  }
+ ],
+ "tokens": {
+  "entrada": 0,
+  "saida": 0,
+  "raciocinio": 0
+ },
+ "modelos_usados": {
+  "grosso": "openai/gpt-6-luna"
+ },
+ "avisos": [],
+ "criadoEm": "2026-09-25T07:00:17",
+ "narrativa": "narrativa-exemplo",
+ "escopo": {},
+ "impressao": "81a21391"
+}

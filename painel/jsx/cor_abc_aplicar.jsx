@@ -1,0 +1,26 @@
+/* Duplica a sequência-fonte e aplica A/B/C. Nunca remove efeito preexistente. */
+(function () {
+    var NOMES=["COR ABC - A TECNICO","COR ABC - B APRENDIDO","COR ABC - C HIBRIDO"];
+    var PREF=String($.global.COR_ABC_PREFIX||"COR ABC");
+    var ROTULOS=$.global.COR_ABC_ROTULOS||((PREF.indexOf("COR V2")===0)?["A CONSERVADOR","B TONAL","C ADAPTATIVO"]:["A TECNICO","B APRENDIDO","C HIBRIDO"]);
+    if(PREF!=="COR ABC"||$.global.COR_ABC_ROTULOS){NOMES=[PREF+" - "+ROTULOS[0],PREF+" - "+ROTULOS[1],PREF+" - "+ROTULOS[2]];}
+    var ARQS=["results_A.json","results_B.json","results_C.json"];
+    function esc(s){return String(s||"").replace(/\\/g,"\\\\").replace(/\"/g,"\\\"");}
+    function json(v){if(v===null||typeof v==="undefined"){return"null";}if(typeof v==="number"||typeof v==="boolean"){return String(v);}if(typeof v==="string"){return"\""+esc(v)+"\"";}if(v instanceof Array){var a=[];for(var i=0;i<v.length;i++){a.push(json(v[i]));}return"["+a.join(",")+"]";}var p=[];for(var k in v){if(v.hasOwnProperty(k)){p.push("\""+esc(k)+"\":"+json(v[k]));}}return"{"+p.join(",")+"}";}
+    if(typeof JSON==="undefined"){JSON={};} JSON.stringify=JSON.stringify||json;
+    function ler(path){var f=new File(path);if(!f.exists){throw new Error("resultado_ausente "+path);}f.encoding="UTF-8";f.open("r");var s=f.read();f.close();return eval("("+s+")");}
+    function seqPorNome(n){for(var i=0;i<app.project.sequences.numSequences;i++){if(String(app.project.sequences[i].name||"")===n){return app.project.sequences[i];}}return null;}
+    function duplicar(seq,nome){var antes={},i,id;for(i=0;i<app.project.sequences.numSequences;i++){id=String(app.project.sequences[i].sequenceID||"");antes[id]=true;}seq.clone();for(i=0;i<app.project.sequences.numSequences;i++){var q=app.project.sequences[i];id=String(q.sequenceID||"");if(!antes[id]){q.name=nome;try{q.projectItem.name=nome;}catch(e){}return q;}}throw new Error("clone_sem_copia");}
+    function isAdjustmentLayer(cl){var m="";try{m=String(cl.projectItem.getMediaPath()||"");}catch(e){}var n=String(cl.name||"").toLowerCase();return !m||n.indexOf("camada de ajuste")>=0;}
+    function encontrarLumetriCorABC(cl){var cs=cl.components;for(var i=0;cs&&i<cs.numItems;i++){if(String(cs[i].matchName||"")==="AE.ADBE Lumetri"&&String(cs[i].displayName||"").indexOf("COR_ABC")>=0){return cs[i];}}return null;}
+    function lumetri(cl){var cs=cl.components;for(var i=0;cs&&i<cs.numItems;i++){if(String(cs[i].matchName||"")==="AE.ADBE Lumetri"){return cs[i];}}return encontrarLumetriCorABC(cl);}
+    function qeClip(seq,track,clip){app.enableQE();app.project.openSequence(String(seq.sequenceID));var qs=qe.project.getActiveSequence(),qt=qs.getVideoTrackAt(track),alvoInicio=Number(clip.start.ticks),alvoNome=String(clip.name||"");for(var i=0;i<qt.numItems;i++){var it=qt.getItemAt(i),tipo="",nm="",st=-1;try{tipo=String(it.type);}catch(e0){}try{nm=String(it.name||"");}catch(e1){}try{st=Number(it.start.ticks);}catch(e2){}if(tipo==="Clip"&&nm===alvoNome&&(st<0||Math.abs(st-alvoInicio)<2)){return it;}}return null;}
+    function garantir(seq,t,c,cl){var l=lumetri(cl);if(l){return l;}var q=qeClip(seq,t,cl);if(!q){throw new Error("qe_clip_nao_encontrado");}var fx=qe.project.getVideoEffectByName("Cor de Lumetri");if(!fx){fx=qe.project.getVideoEffectByName("Lumetri Color");}if(!fx){throw new Error("efeito_lumetri_nao_encontrado");}q.addVideoEffect(fx);return lumetri(cl);}
+    function setProp(l,idx,val){if(typeof val!=="number"){return;}var p=l.properties[idx];if(p){p.setValue(val,true);}}
+    function valores(r){return r.valores||r.sliders||r;}
+    function aplicar(seq,dados){var mapa={};var rs=dados.clips||dados.resultados||[];for(var i=0;i<rs.length;i++){mapa[String(rs[i].id||"")]=rs[i];}var ok=0,skip=0,err=[];for(var t=0;t<seq.videoTracks.numTracks;t++){var tr=seq.videoTracks[t];for(var c=0;c<tr.clips.numItems;c++){var cl=tr.clips[c],id="v"+t+"c"+c,r=mapa[id];if(!r||isAdjustmentLayer(cl)){skip++;continue;}try{var l=garantir(seq,t,c,cl);if(!l){throw new Error("lumetri_nao_apareceu");}try{l.displayName="COR_ABC";}catch(eN){}var v=valores(r);setProp(l,14,Number(v.temperatura||0));setProp(l,15,Number(v.tonalidade||0));setProp(l,16,typeof v.saturacao==="number"?v.saturacao:100);setProp(l,19,Number(v.exposicao||0));setProp(l,20,Number(v.contraste||0));setProp(l,21,Number(v.realces||0));setProp(l,22,Number(v.sombras||0));setProp(l,23,Number(v.brancos||0));setProp(l,24,Number(v.pretos||0));ok++;}catch(e){err.push(id+":"+e);}}}return{aplicados:ok,ignorados:skip,erros:err};}
+    if(!app.project||!app.project.activeSequence){return"ERRO sem sequencia ativa";}var fonte=app.project.activeSequence;if(String(fonte.name||"").indexOf(PREF+" - ")===0){return"ERRO sequencia_original_protegida: ative a fonte";}
+    var base=String($.global.COR_ABC_DATA||"C:/tmp/DECUPA-VIDEO-EQUILIBRADOR-ABC/data/cor_abc"),out=[];
+    for(var n=0;n<3;n++){var existente=seqPorNome(NOMES[n]);var dados=ler(base+"/"+ARQS[n]);var nova=existente||duplicar(fonte,NOMES[n]);out.push({nome:NOMES[n],id:String(nova.sequenceID||""),reaproveitada:!!existente,resultado:aplicar(nova,dados)});}
+    app.project.openSequence(String(fonte.sequenceID||""));return"OK "+JSON.stringify({fonte:String(fonte.name||""),copias:out,ajusteTocado:false});
+})();

@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "versao": "2026-09-25.1",
+ "descricao": "Léxico pt-BR da limpeza de vícios (fala 2.0, N1). Chaves em ASCII; formas em minúsculas e com acento, comparadas depois de brain.falas.limpeza.normalizar (NFC, minúsculas, sem pontuação nas pontas). N-gramas separados por espaço. Fontes: Marcuschi 1989, NURC (Risso/Silva/Urbano 1996), C-ORAL-BRASIL, regra antiga de n1_vad_fillers.py.",
+ "classes": {
+  "hesitacao": {
+   "formas": ["éé", "ééé", "ééh", "eeh", "ehh", "ãh", "ãhn", "ahn", "hã", "hãn", "hum", "humm", "hmm", "hm", "uhm", "ãã", "aham", "uhum", "hanrã"],
+   "regex_alongada": "^(?:é{2,}h*|e{3,}h*|eh{2,}|ã{2,}h*|a{3,}h*|ah{2,}|o{3,}|hu+m{2,}|hm{2,}|m{3,}|u{3,}m*)$",
+   "ambiguas": ["é", "eh", "éh", "ã", "ah"],
+   "conf_ambigua": {"ah": 0.72},
+   "alongaveis": ["é", "eh", "ah", "e", "a", "o"],
+   "alongaveis_fracas": ["a", "o"]
+  },
+  "marcador_abertura": {
+   "sem_pausa": ["então assim", "e aí", "e daí", "pois é", "então", "aí", "daí", "enfim"],
+   "com_pausa": ["bom então", "olha", "ó", "bom", "bem", "tipo", "assim", "veja", "enfim", "é"]
+  },
+  "marcador_fecho": {
+   "sempre": ["né"],
+   "com_pausa_ou_pergunta": ["tipo assim", "e tal", "tá ligado", "sabe", "entendeu", "sacou", "tá", "viu", "certo", "assim"]
+  },
+  "marcador_livre": {
+   "sempre": ["vamos dizer assim", "digamos assim", "tipo assim", "né"],
+   "isolado": ["tipo", "assim", "sabe", "entendeu", "enfim"],
+   "tipo_contexto": {
+    "determinantes": ["esse", "essa", "este", "esta", "aquele", "aquela", "um", "uma", "que", "qual", "o", "do", "no", "tal", "todo", "outro", "mesmo", "nesse", "desse", "deste", "neste", "naquele", "daquele", "algum", "nenhum", "cada", "meu", "seu", "nosso", "qualquer", "certo"],
+    "seguintes": ["de", "do", "da", "dos", "das"]
+   },
+   "repetido": ["aí", "daí", "então"],
+   "repetido_minimo": 3,
+   "repetido_janela_s": 10.0
+  },
+  "regionalismo": {
+   "sempre": ["uai", "sô", "bah", "tchê", "ôxe", "oxe", "oxente", "pô", "pow", "véi", "visse", "égua"],
+   "isolado": ["cara", "mano", "meu", "bicho", "velho", "rapaz"]
+  },
+  "reparo": {
+   "interregnos_fortes": ["melhor dizendo", "quer dizer", "ou melhor", "aliás", "digo"],
+   "interregnos_fracos": ["não", "perdão", "desculpa"],
+   "janela_reparando": 6
+  },
+  "pista_retake": {
+   "sempre": ["deixa eu falar de novo", "deixa eu começar de novo", "deixa eu repetir", "deixa eu refazer", "posso repetir", "posso falar de novo", "posso começar de novo", "pera aí", "peraí", "perai", "pera lá"],
+   "se_isolada": ["vou começar de novo", "vou falar de novo", "vou repetir", "começa de novo", "começar de novo", "vamos de novo", "corta essa", "espera aí", "me perdi", "errei", "desculpa", "perdão", "corta", "de novo", "espera", "pera", "calma", "esquece"],
+   "neutras": ["ai", "ah", "é", "eh", "ops", "opa", "gente", "pessoal", "não", "pô", "nossa", "pera", "calma", "desculpa", "perdão", "de", "novo", "vou", "eu", "deixa", "me", "essa", "isso", "tá", "então", "aí"]
+  }
+ },
+ "excecoes": [
+  "até então", "desde então", "e então", "assim que", "assim como", "assim mesmo", "e assim por diante",
+  "esse tipo de", "este tipo de", "que tipo de", "um tipo de", "tipo de", "que tipo", "esse tipo",
+  "é isso aí", "por aí", "tá aí", "tudo bem", "muito bem", "tão bem", "bem vindo", "bem vindos", "bem vinda", "bem-vindo", "bem-vindos",
+  "tá bom", "muito bom", "tá certo", "está certo", "deu certo", "tudo certo", "dar certo",
+  "você sabe", "ele sabe", "ela sabe", "eu sei", "quem sabe", "a gente sabe", "não sabe", "todo mundo sabe", "só deus sabe", "sabe o que", "sabe quando",
+  "você entendeu", "ele entendeu", "ela entendeu", "você viu", "ele viu", "ela viu", "a gente viu", "eu vi",
+  "o cara", "um cara", "esse cara", "a cara", "na cara", "cara de", "que cara", "meu deus", "meu amor", "meu filho", "meu pai", "meu irmão",
+  "isso quer dizer", "o que quer dizer", "que quer dizer", "não quer dizer", "quer dizer que", "vai quer dizer",
+  "não é", "não foi", "não sei", "digo que", "digo isso", "eu digo", "desculpa por", "peço desculpa", "pedir desculpa", "peço perdão", "pedir perdão"
+ ],
+ "enfase_repeticao": ["muito", "muita", "bem", "mais", "nunca", "não", "sim", "tá", "demais", "super", "tão", "sempre", "lindo", "linda", "bom", "boa", "obrigado", "obrigada", "nossa", "isso", "vai", "vamos", "corre", "nada", "tudo", "cada vez", "de novo", "aos poucos", "pouco a pouco", "devagar"],
+ "conectivos_abertura": ["e", "mas", "porque", "aí", "daí", "então", "tipo", "né", "assim", "é", "bom", "olha", "enfim", "e aí", "e daí", "porém", "só que", "pois", "ou", "nem", "inclusive", "além disso", "depois", "também", "senão", "tanto que", "sendo que", "por isso"],
+ "anafora": ["naquela época", "nessa época", "como eu disse", "como eu falei", "como falei", "isso", "isto", "aquilo", "disso", "nisso", "daquilo", "ele", "ela", "eles", "elas", "dele", "dela", "deles", "delas", "lá", "ali", "esse", "essa", "esses", "essas", "aquele", "aquela", "o mesmo", "a mesma", "também", "tal"],
+ "respostas_pergunta": ["com certeza absoluta", "com certeza", "isso mesmo", "é verdade", "pois é", "sim", "não", "claro", "exatamente", "verdade", "certamente", "exato", "aham", "uhum", "é"],
+ "funcionais_fim": ["de", "do", "da", "dos", "das", "que", "o", "a", "os", "as", "um", "uma", "uns", "umas", "pra", "pro", "para", "com", "e", "mas", "porque", "no", "na", "nos", "nas", "em", "se", "por", "pelo", "pela", "ao", "à", "aos", "às", "num", "numa", "meu", "minha", "seu", "sua", "nosso", "esse", "essa", "este", "esta", "aquele", "aquela", "sem", "sobre", "entre", "até", "como", "quando", "onde", "ou", "nem", "lhe", "me", "te"],
+ "pronomes_sujeito": ["eu", "você", "voce", "ele", "ela", "nós", "vocês", "eles", "elas", "quem", "ninguém", "mundo", "não", "já", "também", "só", "gente"],
+ "protegidos": {
+  "ngramas": ["a gente"],
+  "numeros": ["zero", "dois", "duas", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze", "treze", "quatorze", "catorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte", "trinta", "quarenta", "cinquenta", "sessenta", "setenta", "oitenta", "noventa", "cem", "cento", "duzentos", "trezentos", "quinhentos", "mil", "milhão", "milhões", "bilhão", "primeiro", "primeira", "segundo", "segunda", "terceiro", "terceira"]
+ },
+ "perfis": {
+  "limpo": {"cortar": ["hesitacao", "repeticao", "fragmento", "reinicio", "reparo", "pista", "marcador", "outra_voz"], "conf_min": 0.70, "outra_voz_conf_min": 0.90},
+  "natural": {"cortar": ["hesitacao", "repeticao", "fragmento", "reinicio", "reparo", "pista"], "conf_min": 0.75},
+  "verbatim": {"cortar": [], "conf_min": 1.01}
+ },
+ "perfil_padrao": "natural"
+}

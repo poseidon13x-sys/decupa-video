@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "tipo": "gabarito_fala_manual",
+ "captura": "captura_antes",
+ "casos": [
+  {
+   "tipo": "sintoma",
+   "descricao": "caso 1: «tirar vícios» não risca nada no antes"
+  },
+  {
+   "tipo": "vicio_nao_pego",
+   "arquivo": "A002.MP4",
+   "inicio": 6.0,
+   "fim": 6.3,
+   "descricao": "hesitação que a transcrição antiga não escreveu",
+   "palavras": [
+    {
+     "arquivo": "A002.MP4",
+     "start": 6.0,
+     "end": 6.25,
+     "word": "éé"
+    }
+   ]
+  },
+  {
+   "tipo": "vicio_falso",
+   "palavras": [
+    {
+     "arquivo": "A001.MP4",
+     "start": 4.36,
+     "end": 4.66,
+     "word": "muito"
+    }
+   ]
+  },
+  {
+   "tipo": "retake_nao_detectado",
+   "descricao": "mesma ideia em dois arquivos",
+   "membros": [
+    {
+     "arquivo": "A001.MP4",
+     "in": 1.0,
+     "out": 6.0
+    },
+    {
+     "arquivo": "A002.MP4",
+     "in": 0.5,
+     "out": 5.5
+    }
+   ],
+   "melhor": {
+    "arquivo": "A002.MP4",
+    "in": 0.5,
+    "out": 5.5
+   }
+  },
+  {
+   "tipo": "descarte_errado",
+   "arquivo": "A002.MP4",
+   "inicio": 15.0,
+   "fim": 17.0
+  },
+  {
+   "tipo": "revisado_sem_cortes",
+   "arquivo": "A002.MP4",
+   "inicio": 18.0,
+   "fim": 20.0
+  }
+ ],
+ "revisados": [],
+ "correcoes": [
+  {
+   "arquivo": "A002.MP4",
+   "start": 3.86,
+   "word": "também",
+   "classe": "marcador"
+  }
+ ],
+ "notaQualitativa": {
+  "antes": {
+   "nota": 2,
+   "acertos": [
+    "achou o ouro"
+   ],
+   "erros": [
+    "não tirou vício"
+   ]
+  },
+  "depois": {
+   "nota": null,
+   "acertos": [],
+   "erros": []
+  }
+ }
+}

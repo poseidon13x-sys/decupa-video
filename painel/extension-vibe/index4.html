@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>DECUPA.VIDEO v4</title>
+  <link rel="stylesheet" href="css/v4.css">
+</head>
+<body>
+  <!-- Painel comercial v4. Esta página abre no CEP e também no harness local;
+       no navegador comum as ações são simuladas e o banner deixa isso explícito. -->
+  <div id="vibe-root"></div>
+
+  <!-- padrão da casa: sem módulos, sem build, sem CDN. <script> em ordem de dependência,
+       cada um pendura seu namespace em window.VIBE. -->
+  <script src="js/v4/config.js"></script>
+  <script src="js/v4/estado.js"></script>
+  <script src="js/v4/icons.js"></script>
+  <script src="js/v4/ui.js"></script>
+  <!-- recusa com ação: mecanismo comum do painel (nasceu na aba Livre).
+       Carrega logo depois do toast, antes de qualquer tela que recuse. -->
+  <script src="js/v4/recusa.js"></script>
+  <script src="js/v4/portao.js"></script>
+  <!-- views/ferramentas por fase: registram-se em VIBE.views / VIBE.estacoes /
+       VIBE.tools ANTES do boot da navegação (que roda no DOMContentLoaded) -->
+  <script src="js/v4/ponte.js"></script>
+  <script src="js/v4/markers-proveniencia.js"></script>
+  <script src="js/v4/componentes-remotos-estado.js"></script>
+  <script src="js/v4/legal.js"></script>
+  <script src="js/v4/custos.js"></script>
+  <script src="js/v4/gen-prompt.js"></script>
+  <script src="js/v4/gen-api.js"></script>
+  <script src="js/v4/gen-estado.js"></script>
+  <script src="js/v4/sequence-context.js"></script>
+  <script src="js/v4/project-store.js"></script>
+  <script src="js/v4/sequencia-trabalho.js"></script>
+  <script src="js/v4/diretor-args.js"></script>
+  <script src="js/v4/diretor-snapshot.js"></script>
+  <script src="js/v4/calibrador-decupagem.js"></script>
+  <script src="js/v4/fila.js"></script>
+  <script src="js/v4/proxy-vigia.js"></script>
+  <!-- Preparacao automatica: largada.js e logica pura (testada em node) e
+       largada-ui.js e a tela; ambos carregam ANTES do fluxo.js, que registra
+       a entrada na estacao Comecar -->
+  <script src="js/v4/largada.js"></script>
+  <script src="js/v4/largada-ui.js"></script>
+  <script src="js/v4/briefing.js"></script>
+  <script src="js/v4/dock.js"></script>
+  <!-- grade na batida: waveform.js (forma de onda) e grade.js (assistente)
+       carregam ANTES do fluxo.js, que abre o assistente pela estação Montar -->
+  <script src="js/v4/waveform.js"></script>
+  <script src="js/v4/fala_mostrador.js"></script>
+  <script src="js/v4/fala.js"></script>
+  <!-- FALAS (26/08): livro-falas.js é o índice + decisões da fala (livro.json);
+       fala-editor.js é o editor único por palavra. Os dois carregam logo após o
+       fala.js (só dependem dele) e antes de fala-ui.js / takes-falas.js -->
+  <script src="js/v4/livro-falas.js"></script>
+  <script src="js/v4/fala-editor.js"></script>
+  <script src="js/v4/fala-vazio.js"></script>
+  <script src="js/v4/grade.js"></script>
+  <script src="js/v4/previa.js"></script>
+  <!-- caixa-preta do Diretor (1.5A): carrega ANTES do fluxo.js, que chama os
+       4 hooks (pedido/resposta/plano/decisão) — falha aqui nunca derruba nada -->
+  <script src="js/v4/diretor-forense.js"></script>
+  <script src="js/v4/fluxo.js"></script>
+  <script src="js/v4/som.js"></script>
+  <script src="js/v4/som-ui.js"></script>
+  <script src="js/v4/fala-ui.js"></script>
+  <script src="js/v4/briefing-ui.js"></script>
+  <script src="js/v4/fila-ui.js"></script>
+  <script src="js/v4/takes-usados.js"></script>
+  <script src="js/v4/takes-selecao.js"></script>
+  <script src="js/v4/takes-acervo-timeline.js"></script>
+  <script src="js/v4/acervo-offline.js"></script>
+  <script src="js/v4/takes-vazio.js"></script>
+  <script src="js/v4/takes-familias.js"></script>
+  <script src="js/v4/takes-vista-acervos.js"></script>
+  <script src="js/v4/takes-resumo.js"></script>
+  <!-- FALAS: a terceira sub-aba de Takes se registra no takes-resumo.js
+       (registrarSubAba) — depois dele, antes do takes.js que monta a barra -->
+  <!-- Fala 2.0 (25/09): IA da fala (catálogo/modelos/custo/rodarCli), estado da
+       conversa de montagem (falas/narrativas/<id>/) e a conversa na FALAS;
+       carregam entre takes-resumo.js e takes-falas.js, nesta ordem -->
+  <script src="js/v4/falas-ia.js"></script>
+  <script src="js/v4/falas-narrativa.js"></script>
+  <script src="js/v4/falas-narrativa-ui.js"></script>
+  <script src="js/v4/takes-falas.js"></script>
+  <script src="js/v4/takes.js"></script>
+  <script src="js/v4/grading.js"></script>
+  <script src="js/v4/livre.js"></script>
+  <script src="js/v4/portas.js"></script>
+  <script src="js/v4/gen.js"></script>
+  <script src="js/v4/ajustes.js"></script>
+  <script src="js/v4/eleven.js"></script>
+  <script src="js/v4/narracao.js"></script>
+  <!-- aviso honesto do topo: projeto aberto de dentro da pasta de cópias
+       automáticas do Premiere. Puro, sem ponte; o nav.js consome. -->
+  <script src="js/v4/projeto-autosave.js"></script>
+  <!-- aba «Produzir» em obra: só aparece com a flag de dev ligada na memória do
+       painel. produzir.js é o estado; produzir-ui.js é a tela e hospeda a prévia
+       viva do previa.js, carregado bem antes. Entre os dois entram os módulos
+       donos de cada etapa (F4.x) — produzir-brutos.js é a etapa 1, e reusa o
+       largada.js/ponte.js carregados lá em cima. A etapa 2 (produzir-proxies.js)
+       vem depois da 1: ela CONSOME o lote que a etapa 1 registra. A etapa 3
+       (produzir-decupagem.js) vem depois das duas: consome o lote da 1 e a
+       cobertura de proxies da 2. A etapa 4 (produzir-musica.js) reusa o
+       portao.js, o grade.js, o som.js e o fluxo.js carregados lá em cima —
+       ela não tem motor próprio de batida. A etapa 5 (produzir-estilo.js) vem
+       depois da 4: o pulso dos cards é o BPM da grade que a etapa 4 lê, e a
+       receita mora na memória do Diretor (fluxo.js + project-store.js). -->
+  <script src="js/v4/produzir.js"></script>
+  <script src="js/v4/produzir-brutos.js"></script>
+  <script src="js/v4/produzir-proxies.js"></script>
+  <script src="js/v4/produzir-decupagem.js"></script>
+  <script src="js/v4/produzir-musica.js"></script>
+  <script src="js/v4/produzir-estilo.js"></script>
+  <script src="js/v4/produzir-fala.js"></script>
+  <!-- A etapa 7 (produzir-resumo.js) e um plugue magro sobre o motor do
+       takes-resumo.js (carregado la em cima, antes do takes.js): ela nao tem
+       CLI proprio nem leitor de disco proprio. Vem depois da 6, na ordem da
+       linha, e antes da casca que a hospeda. -->
+  <script src="js/v4/produzir-resumo.js"></script>
+  <!-- A etapa 8 (produzir-ideia.js) e o pre-voo do Diretor de sempre: le
+       pelas portas do fluxo.js/ponte.js (os ~20 gates continuam DENTRO de
+       rodarDiretor) e dispara por VIBE.montagemUI.gerarIdeia. Vem depois da
+       7, na ordem da linha, e antes da casca que a hospeda. -->
+  <script src="js/v4/produzir-ideia.js"></script>
+  <!-- O modo FILA AUTOMATIZADA (produzir-fila.js) hospeda os corpos das
+       etapas 4/5/6 na mini-config e le o plano pela largada/ponte: vem
+       depois de TODAS as etapas e antes da casca que o hospeda. -->
+  <script src="js/v4/produzir-fila.js"></script>
+  <script src="js/v4/produzir-ui.js"></script>
+  <script src="js/v4/nav.js"></script>
+</body>
+</html>

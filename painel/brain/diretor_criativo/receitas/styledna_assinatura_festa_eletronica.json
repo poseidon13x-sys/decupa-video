@@ -1,0 +1,171 @@
+{
+  "tipo": "festa_eletronica",
+  "fonte": "medido",
+  "n_videos": 9,
+  "videos": [
+    "REFERENCIA FESTA ELETRONICA 01_1",
+    "REFERENCIA FESTA ELETRONICA 03_1",
+    "REFERENCIA FESTA ELETRONICA 08_1",
+    "REFERENCIA FESTA ELETRONICA 04_1",
+    "REFERENCIA FESTA ELETRONICA 05_1",
+    "REFERENCIA FESTA ELETRONICA 09_1_1",
+    "REFERENCIA FESTA ELETRONICA 06_1",
+    "REFERENCIA FESTA ELETRONICA 07_1",
+    "REFERENCIA FESTA ELETRONICA 02_1"
+  ],
+  "dur_total_min": 9.17,
+  "n_cortes_total": 941,
+  "deteccao": {
+    "detector": "PySceneDetect ContentDetector",
+    "threshold": 27.0,
+    "min_cena_frames": 1,
+    "filtro_strobe": {
+      "ativo": true,
+      "dur_max_frames": 2,
+      "run_min": 6,
+      "n_runs_colapsados": 9,
+      "n_cortes_removidos": 81,
+      "fonte": "filtro de detecção calibrável (não medido, não é estilo): colapsa runs >= run_min de cenas <= dur_max_frames — falso corte de strobe/flash; rajada real (runs 3-5 de 2-3f) passa intacta",
+      "calibravel": true
+    },
+    "fonte": "referência do projeto (PRD F1); min_scene_len em nível de frame por causa da rajada declarada (2-3 frames); filtro_strobe colapsa falso corte de luz pulsante; calibrável",
+    "calibravel": true
+  },
+  "drop_no_grid": {
+    "ativo": true,
+    "verificacao": {
+      "offsets_ms_por_video": {
+        "REFERENCIA FESTA ELETRONICA 01_1": 3.1,
+        "REFERENCIA FESTA ELETRONICA 03_1": 1172.7,
+        "REFERENCIA FESTA ELETRONICA 08_1": 421.4,
+        "REFERENCIA FESTA ELETRONICA 04_1": -282.3,
+        "REFERENCIA FESTA ELETRONICA 05_1": -70.1,
+        "REFERENCIA FESTA ELETRONICA 09_1_1": -439.8,
+        "REFERENCIA FESTA ELETRONICA 06_1": 23.9,
+        "REFERENCIA FESTA ELETRONICA 07_1": -194.8,
+        "REFERENCIA FESTA ELETRONICA 02_1": -68.8
+      },
+      "tolerancia_ms": 40.0,
+      "nota": "drop_s é automático (sem o editor travar): offset grande pode ser drop mal detectado, não regra violada"
+    },
+    "fonte": "declarado pelo editor 09/jul (verbatim: 'o drop eu sempre corto no grid, o take do drop sempre é cortado na batida exata do drop, nunca em sincope, é um padrao meu')",
+    "calibravel": false
+  },
+  "rajada_regra": {
+    "max_frames": 3,
+    "fonte": "declarado pelo editor 09/jul (verbatim: 'rajada é sempre takes com no maximo 3 frames de duracao')",
+    "calibravel": false
+  },
+  "abertura": {
+    "ordem": [
+      "fachada_rua",
+      "drone",
+      "espaco_vazio"
+    ],
+    "fonte": "declarado pelo editor 09/jul (verbatim: 'eu geralmente abro o video com takes abertos do espaço vazio, e se tiver videos da rua com fachada, geralmente eu abro com esses takes, ou drone se tiver na gravação')",
+    "calibravel": true
+  },
+  "duracoes": {
+    "mediana_s": 0.267,
+    "media_s": 0.579,
+    "p10_s": 0.042,
+    "p90_s": 1.043,
+    "cv": 2.519,
+    "mediana_beats": 0.555,
+    "p10_beats": 0.099,
+    "p90_beats": 2.225,
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "repeticao": {
+    "run_max": 4,
+    "run_max_por_video": [
+      3,
+      1,
+      3,
+      1,
+      3,
+      4,
+      7,
+      12,
+      3
+    ],
+    "taxa_pares_similares": 0.178,
+    "tolerancia_frac": 0.15,
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "bursts": {
+    "n": 32,
+    "taxa_por_min": 3.491,
+    "frac_em_fill": 0.0,
+    "max_frames": 3,
+    "limiar_run": 3,
+    "mediana_frames_membros": 2.0,
+    "n_takes_em_rajada": 119,
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE); critério de rajada = declarado pelo editor 09/jul (verbatim: 'rajada é sempre takes com no maximo 3 frames de duracao')",
+    "calibravel": true
+  },
+  "heroes": {
+    "n": 264,
+    "taxa_por_min": 28.8,
+    "frac_no_drop": 0.364,
+    "limiar_dur_rel": 2.0,
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "arco": {
+    "densidade_por_terco_cpm": [
+      80.44,
+      108.76,
+      113.58
+    ],
+    "densidade_por_secao_cpm": {
+      "pre_drop": 89.68,
+      "drop": 123.62,
+      "fade": 59.93
+    },
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "microtiming": {
+    "frac_no_grid": 0.22,
+    "frac_antecipado": 0.376,
+    "frac_atrasado": 0.404,
+    "offset_ms_p50": 8.5,
+    "offset_ms_abs_p50": 102.7,
+    "offset_ms_p10": -170.0,
+    "offset_ms_p90": 183.3,
+    "limiar_grid_ms": 40.0,
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "ancoragem": {
+    "frac_beat": 0.22,
+    "frac_harmonico": 0.102,
+    "frac_rapido": 0.114,
+    "frac_vacuo": 0.564,
+    "n_cortes_medidos": 941,
+    "tolerancia_ms": 40.0,
+    "camada_rapida": {
+      "janela_max_beats": 1.0,
+      "a_cada_compassos": 4,
+      "nota": "interpretação calibrável do 'só em momentos mt curtos, antes de fim de compassos longos' (não é número medido)"
+    },
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE); interpretação = declarado pelo editor 09/jul ('me referencio em elementos melódicos como acordes, leads, brass graves'; evita elementos rápidos, 'só em momentos mt curtos, antes de fim de compassos longos')",
+    "calibravel": true
+  },
+  "respiros": {
+    "n_pos_burst": 9,
+    "frac_burst_seguido": 0.281,
+    "dur_mediana_s": 0.959,
+    "limiar_dur_rel": 1.5,
+    "fonte": "medido: agregado de 9 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "slowmo": {
+    "status": "nao_medido",
+    "fonte": "stub_v2",
+    "nota": "detecção por visão fica pra v2 (ver fingerprint.detectar_slowmo)"
+  }
+}

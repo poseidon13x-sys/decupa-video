@@ -1,0 +1,2 @@
+# Dependências usadas somente para desenvolver e testar. Não entram no RC.
+pytest>=8.0

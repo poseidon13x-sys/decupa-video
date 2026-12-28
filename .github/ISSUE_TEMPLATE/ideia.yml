@@ -1,0 +1,11 @@
+name: Ideia de ferramenta
+description: Algo que ajudaria na sua edição
+labels: [ideia]
+body:
+  - type: textarea
+    attributes: {label: Qual tarefa toma o seu tempo hoje}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Como você imagina a ferramenta}
+  - type: dropdown
+    attributes: {label: Quer ajudar a construir, options: ["Sim", "Posso testar", "Só a ideia"]}

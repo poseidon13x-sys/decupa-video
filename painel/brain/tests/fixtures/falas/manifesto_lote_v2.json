@@ -1,0 +1,850 @@
+{
+ "sequencia": {
+  "fps": 29.97,
+  "w": 3840,
+  "h": 2160
+ },
+ "originais": {
+  "C0101": "G:/casamento ficticio/cam A/C0101.MP4",
+  "C0102": "G:/casamento ficticio/cam B/C0102.MP4",
+  "LAPELA": "G:/casamento ficticio/audio/LAPELA.wav"
+ },
+ "resolucoes": {
+  "G:/casamento ficticio/cam A/C0101.MP4": [
+   3840,
+   2160
+  ],
+  "G:/casamento ficticio/cam B/C0102.MP4": [
+   3840,
+   2160
+  ],
+  "G:/casamento ficticio/audio/LAPELA.wav": [
+   1920,
+   1080
+  ]
+ },
+ "orientacoes": {
+  "G:/casamento ficticio/cam A/C0101.MP4": "paisagem",
+  "G:/casamento ficticio/cam B/C0102.MP4": "paisagem",
+  "G:/casamento ficticio/audio/LAPELA.wav": "paisagem"
+ },
+ "midias": {
+  "C0101": "video",
+  "C0102": "video",
+  "LAPELA": "audio"
+ },
+ "audios": {
+  "C0101": "analise_fala/audio/C0101.wav",
+  "C0102": "analise_fala/audio/C0102.wav",
+  "LAPELA": "analise_fala/audio/LAPELA.wav"
+ },
+ "modelo_grupos": "openai/gpt-6-luna",
+ "diarizacao": true,
+ "diarizacao_fonte": "eleven",
+ "asr": {
+  "modo": "auto",
+  "nuvem_consentida": true,
+  "por_audio": {
+   "C0101": {
+    "fonte": "eleven",
+    "modelo": "scribe_v2"
+   },
+   "C0102": {
+    "fonte": "eleven",
+    "modelo": "scribe_v2"
+   },
+   "LAPELA": {
+    "fonte": "whisperx",
+    "modelo": "large-v3"
+   }
+  }
+ },
+ "custo": {
+  "usd": 0.031,
+  "eleven_usd": 0.022,
+  "openrouter_usd": 0.009,
+  "jev_usd": 0.0
+ },
+ "takes": [
+  {
+   "src": "C0101",
+   "in": 3.7,
+   "out": 8.16,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "Éé a gente se conheceu na faculdade, né?",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "C0101",
+   "com_audio": true,
+   "preview_in": 3.7,
+   "preview_out": 8.16,
+   "palavras": [
+    {
+     "word": "Éé",
+     "start": 4.0,
+     "end": 4.32,
+     "score": 0.93,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "hesitacao",
+     "vicio_conf": 0.95,
+     "vicio_regra": "hes.lexico",
+     "vicio": true
+    },
+    {
+     "word": "a",
+     "start": 4.92,
+     "end": 5.24,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "gente",
+     "start": 5.34,
+     "end": 5.66,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "se",
+     "start": 5.76,
+     "end": 6.08,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "conheceu",
+     "start": 6.18,
+     "end": 6.5,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "na",
+     "start": 6.6,
+     "end": 6.92,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "faculdade,",
+     "start": 7.02,
+     "end": 7.34,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "né?",
+     "start": 7.44,
+     "end": 7.76,
+     "score": 0.93,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "marcador",
+     "vicio_conf": 0.85,
+     "vicio_regra": "mrc.fim",
+     "marcador": true
+    }
+   ],
+   "sprite": "sprites/fala/C0101_3_7.jpg",
+   "pausas": [
+    {
+     "start": 4.32,
+     "end": 4.92,
+     "dur": 0.6,
+     "classe": "respiro",
+     "cortada": false
+    }
+   ],
+   "eventos": [],
+   "qualidade": {
+    "asr_media": 0.93,
+    "vicios_por_min": 12.0,
+    "palavras_por_s": 2.1,
+    "pausas_longas": 0,
+    "completa": true
+   },
+   "motivo_pilha": "unica",
+   "unidades": [
+    {
+     "id": "381a575f.0",
+     "h": "381a575f",
+     "i0": 0,
+     "i1": 1,
+     "in": 4.0,
+     "out": 4.32,
+     "texto": "Éé",
+     "fecha": false,
+     "pausa_antes": null,
+     "pausa_depois": 0.6,
+     "flags": []
+    },
+    {
+     "id": "cec3f310.0",
+     "h": "cec3f310",
+     "i0": 1,
+     "i1": 8,
+     "in": 4.92,
+     "out": 7.76,
+     "texto": "a gente se conheceu na faculdade, né?",
+     "fecha": true,
+     "pausa_antes": 0.6,
+     "pausa_depois": null,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "src": "C0101",
+   "in": 13.7,
+   "out": 20.18,
+   "pilha": "variacao",
+   "grupo": 0,
+   "texto": "E o que eu mais eu mais admiro nele é a paci- a paciência",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "C0101",
+   "com_audio": true,
+   "preview_in": 13.7,
+   "preview_out": 20.18,
+   "palavras": [
+    {
+     "word": "E",
+     "start": 14.0,
+     "end": 14.32,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "o",
+     "start": 14.42,
+     "end": 14.74,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "que",
+     "start": 14.84,
+     "end": 15.16,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "eu",
+     "start": 15.26,
+     "end": 15.58,
+     "score": 0.81,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "repeticao",
+     "vicio_conf": 0.9,
+     "vicio_regra": "rep.imediata",
+     "vicio": true
+    },
+    {
+     "word": "mais",
+     "start": 15.68,
+     "end": 16.0,
+     "score": 0.81,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "repeticao",
+     "vicio_conf": 0.9,
+     "vicio_regra": "rep.imediata",
+     "vicio": true
+    },
+    {
+     "word": "eu",
+     "start": 16.1,
+     "end": 16.42,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "mais",
+     "start": 16.52,
+     "end": 16.84,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "admiro",
+     "start": 16.94,
+     "end": 17.26,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "nele",
+     "start": 17.36,
+     "end": 17.68,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "é",
+     "start": 17.78,
+     "end": 18.1,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "a",
+     "start": 18.2,
+     "end": 18.52,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "paci-",
+     "start": 18.62,
+     "end": 18.94,
+     "score": 0.81,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "fragmento",
+     "vicio_conf": 0.8,
+     "vicio_regra": "frag.prefixo",
+     "vicio": true
+    },
+    {
+     "word": "a",
+     "start": 19.04,
+     "end": 19.36,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "paciência",
+     "start": 19.46,
+     "end": 19.78,
+     "score": 0.81,
+     "falante": "SPEAKER_00"
+    }
+   ],
+   "sprite": "sprites/fala/C0101_13_7.jpg",
+   "pausas": [],
+   "eventos": [],
+   "qualidade": {
+    "asr_media": 0.81,
+    "vicios_por_min": 18.5,
+    "palavras_por_s": 2.2,
+    "pausas_longas": 0,
+    "completa": false
+   },
+   "motivo_pilha": "variacao",
+   "unidades": [
+    {
+     "id": "beae625d.0",
+     "h": "beae625d",
+     "i0": 0,
+     "i1": 14,
+     "in": 14.0,
+     "out": 19.78,
+     "texto": "E o que eu mais eu mais admiro nele é a paci- a paciência",
+     "fecha": false,
+     "pausa_antes": null,
+     "pausa_depois": null,
+     "flags": [
+      "incompleta",
+      "inicia_conectivo"
+     ],
+     "grupo_variante": "g0",
+     "papel": "variacao",
+     "rank": 2,
+     "score": 0.58
+    }
+   ],
+   "variante": {
+    "grupo": 0,
+    "rank": 2,
+    "de": 2,
+    "score": 0.58,
+    "escolhida": false,
+    "criterio": "score",
+    "motivo": "frase incompleta (recomeço)"
+   }
+  },
+  {
+   "src": "C0101",
+   "in": 21.7,
+   "out": 26.5,
+   "pilha": "ouro",
+   "grupo": 0,
+   "texto": "E o que eu mais admiro nele é a paciência.",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "C0101",
+   "com_audio": true,
+   "preview_in": 21.7,
+   "preview_out": 26.5,
+   "palavras": [
+    {
+     "word": "E",
+     "start": 22.0,
+     "end": 22.32,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "o",
+     "start": 22.42,
+     "end": 22.74,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "que",
+     "start": 22.84,
+     "end": 23.16,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "eu",
+     "start": 23.26,
+     "end": 23.58,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "mais",
+     "start": 23.68,
+     "end": 24.0,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "admiro",
+     "start": 24.1,
+     "end": 24.42,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "nele",
+     "start": 24.52,
+     "end": 24.84,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "é",
+     "start": 24.94,
+     "end": 25.26,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "a",
+     "start": 25.36,
+     "end": 25.68,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "paciência.",
+     "start": 25.78,
+     "end": 26.1,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    }
+   ],
+   "sprite": "sprites/fala/C0101_21_7.jpg",
+   "pausas": [],
+   "eventos": [
+    {
+     "texto": "(risos)",
+     "tipo": "audio_event",
+     "start": 26.1,
+     "end": 26.9,
+     "falante": "SPEAKER_00"
+    }
+   ],
+   "qualidade": {
+    "asr_media": 0.93,
+    "vicios_por_min": 0.0,
+    "palavras_por_s": 2.3,
+    "pausas_longas": 0,
+    "completa": true
+   },
+   "motivo_pilha": "vencedora",
+   "unidades": [
+    {
+     "id": "48718609.0",
+     "h": "48718609",
+     "i0": 0,
+     "i1": 10,
+     "in": 22.0,
+     "out": 26.1,
+     "texto": "E o que eu mais admiro nele é a paciência.",
+     "fecha": true,
+     "pausa_antes": null,
+     "pausa_depois": null,
+     "flags": [
+      "inicia_conectivo"
+     ],
+     "grupo_variante": "g0",
+     "papel": "escolhida",
+     "rank": 1,
+     "score": 0.91
+    }
+   ],
+   "variante": {
+    "grupo": 0,
+    "rank": 1,
+    "de": 2,
+    "score": 0.91,
+    "escolhida": true,
+    "criterio": "score",
+    "motivo": "completa e fluente"
+   }
+  },
+  {
+   "src": "C0102",
+   "in": 2.7,
+   "out": 6.64,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "Tipo assim, ela sempre foi muito decidida.",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_01",
+   "audio_id": "C0102",
+   "com_audio": true,
+   "preview_in": 2.7,
+   "preview_out": 6.64,
+   "palavras": [
+    {
+     "word": "Tipo",
+     "start": 3.0,
+     "end": 3.32,
+     "score": 0.93,
+     "falante": "SPEAKER_01",
+     "vicio_tipo": "hesitacao",
+     "vicio_conf": 0.9,
+     "vicio_regra": "hes.compat_030",
+     "vicio": true
+    },
+    {
+     "word": "assim,",
+     "start": 3.82,
+     "end": 4.14,
+     "score": 0.93,
+     "falante": "SPEAKER_01",
+     "vicio_tipo": "marcador",
+     "vicio_conf": 0.8,
+     "vicio_regra": "mrc.abertura",
+     "marcador": true
+    },
+    {
+     "word": "ela",
+     "start": 4.24,
+     "end": 4.56,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "sempre",
+     "start": 4.66,
+     "end": 4.98,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "foi",
+     "start": 5.08,
+     "end": 5.4,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "muito",
+     "start": 5.5,
+     "end": 5.82,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "decidida.",
+     "start": 5.92,
+     "end": 6.24,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    }
+   ],
+   "sprite": "sprites/fala/C0102_2_7.jpg",
+   "pausas": [
+    {
+     "start": 3.32,
+     "end": 3.82,
+     "dur": 0.5,
+     "classe": "respiro",
+     "cortada": false
+    }
+   ],
+   "eventos": [],
+   "qualidade": {
+    "asr_media": 0.93,
+    "vicios_por_min": 8.0,
+    "palavras_por_s": 2.0,
+    "pausas_longas": 0,
+    "completa": true
+   },
+   "motivo_pilha": "unica",
+   "unidades": [
+    {
+     "id": "5731597f.0",
+     "h": "5731597f",
+     "i0": 0,
+     "i1": 1,
+     "in": 3.0,
+     "out": 3.32,
+     "texto": "Tipo",
+     "fecha": false,
+     "pausa_antes": null,
+     "pausa_depois": 0.5,
+     "flags": [
+      "inicia_conectivo"
+     ]
+    },
+    {
+     "id": "6436e015.0",
+     "h": "6436e015",
+     "i0": 1,
+     "i1": 7,
+     "in": 3.82,
+     "out": 6.24,
+     "texto": "assim, ela sempre foi muito decidida.",
+     "fecha": true,
+     "pausa_antes": 0.5,
+     "pausa_depois": null,
+     "flags": [
+      "inicia_conectivo"
+     ]
+    }
+   ]
+  },
+  {
+   "src": "C0102",
+   "in": 11.7,
+   "out": 15.24,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "Sabe, eu nunca vi os dois brigarem.",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_01",
+   "audio_id": "C0102",
+   "com_audio": true,
+   "preview_in": 11.7,
+   "preview_out": 15.24,
+   "palavras": [
+    {
+     "word": "Sabe,",
+     "start": 12.0,
+     "end": 12.32,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "eu",
+     "start": 12.42,
+     "end": 12.74,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "nunca",
+     "start": 12.84,
+     "end": 13.16,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "vi",
+     "start": 13.26,
+     "end": 13.58,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "os",
+     "start": 13.68,
+     "end": 14.0,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "dois",
+     "start": 14.1,
+     "end": 14.42,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    },
+    {
+     "word": "brigarem.",
+     "start": 14.52,
+     "end": 14.84,
+     "score": 0.93,
+     "falante": "SPEAKER_01"
+    }
+   ],
+   "sprite": "sprites/fala/C0102_11_7.jpg",
+   "eventos": [],
+   "qualidade": {
+    "asr_media": 0.93,
+    "vicios_por_min": 0.0,
+    "palavras_por_s": 2.2,
+    "pausas_longas": 0,
+    "completa": true
+   },
+   "motivo_pilha": "unica",
+   "unidades": [
+    {
+     "id": "f3beef20.0",
+     "h": "f3beef20",
+     "i0": 0,
+     "i1": 7,
+     "in": 12.0,
+     "out": 14.84,
+     "texto": "Sabe, eu nunca vi os dois brigarem.",
+     "fecha": true,
+     "pausa_antes": null,
+     "pausa_depois": null,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "src": "LAPELA",
+   "in": 0.5,
+   "out": 5.06,
+   "pilha": "ouro",
+   "grupo": null,
+   "texto": "Então hum a gente quer agradecer a todos.",
+   "frac_diretor": 0.0,
+   "falante": "SPEAKER_00",
+   "audio_id": "LAPELA",
+   "com_audio": true,
+   "preview_in": 0.5,
+   "preview_out": 5.06,
+   "palavras": [
+    {
+     "word": "Então",
+     "start": 0.8,
+     "end": 1.12,
+     "score": 0.93,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "marcador",
+     "vicio_conf": 0.8,
+     "vicio_regra": "mrc.abertura",
+     "marcador": true
+    },
+    {
+     "word": "hum",
+     "start": 1.22,
+     "end": 1.54,
+     "score": 0.93,
+     "falante": "SPEAKER_00",
+     "vicio_tipo": "hesitacao",
+     "vicio_conf": 0.95,
+     "vicio_regra": "hes.lexico",
+     "vicio": true
+    },
+    {
+     "word": "a",
+     "start": 2.24,
+     "end": 2.56,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "gente",
+     "start": 2.66,
+     "end": 2.98,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "quer",
+     "start": 3.08,
+     "end": 3.4,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "agradecer",
+     "start": 3.5,
+     "end": 3.82,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "a",
+     "start": 3.92,
+     "end": 4.24,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    },
+    {
+     "word": "todos.",
+     "start": 4.34,
+     "end": 4.66,
+     "score": 0.93,
+     "falante": "SPEAKER_00"
+    }
+   ],
+   "sprite": "",
+   "pausas": [
+    {
+     "start": 1.54,
+     "end": 2.24,
+     "dur": 0.7,
+     "classe": "respiro",
+     "cortada": false
+    }
+   ],
+   "eventos": [],
+   "qualidade": {
+    "asr_media": 0.93,
+    "vicios_por_min": 9.0,
+    "palavras_por_s": 1.9,
+    "pausas_longas": 0,
+    "completa": true
+   },
+   "motivo_pilha": "unica",
+   "unidades": [
+    {
+     "id": "b5f4d9e8.0",
+     "h": "b5f4d9e8",
+     "i0": 0,
+     "i1": 2,
+     "in": 0.8,
+     "out": 1.54,
+     "texto": "Então hum",
+     "fecha": false,
+     "pausa_antes": null,
+     "pausa_depois": 0.7,
+     "flags": [
+      "inicia_conectivo"
+     ]
+    },
+    {
+     "id": "ce8dea98.0",
+     "h": "ce8dea98",
+     "i0": 2,
+     "i1": 8,
+     "in": 2.24,
+     "out": 4.66,
+     "texto": "a gente quer agradecer a todos.",
+     "fecha": true,
+     "pausa_antes": 0.7,
+     "pausa_depois": null,
+     "flags": []
+    }
+   ]
+  }
+ ],
+ "limpeza": {
+  "versao": 1,
+  "perfil": "natural",
+  "lexico": "2026-09-25.1.991cca5e",
+  "jev": false,
+  "regionalismos": "manter"
+ }
+}

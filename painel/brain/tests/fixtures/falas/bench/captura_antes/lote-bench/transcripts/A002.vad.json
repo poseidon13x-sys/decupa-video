@@ -1,0 +1,18 @@
+{
+ "dur_s": 21.0,
+ "fala": [
+  [
+   0.4,
+   20.1
+  ]
+ ],
+ "vaos": [
+  {
+   "start": 6.2,
+   "end": 6.4,
+   "dur": 0.2,
+   "classe": "respiro"
+  }
+ ],
+ "fillers": []
+}

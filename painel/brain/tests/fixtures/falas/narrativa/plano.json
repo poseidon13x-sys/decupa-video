@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "id": "narrativa-exemplo",
+ "criadoEm": "2026-09-25T10:00:00",
+ "acervo": "",
+ "entradaId": "",
+ "alvo_s": null,
+ "tolerancia_s": 1.0,
+ "uso": null,
+ "perfil": "natural",
+ "modelos": {
+  "grosso": "openai/gpt-6-luna",
+  "forte": "anthropic/claude-opus-5.5",
+  "juiz": "typesafe/jev-1.13"
+ },
+ "estados": {
+  "9a88700c.beae625d.0": "fora"
+ },
+ "historico": [
+  {
+   "papel": "ia",
+   "tipo": "leu",
+   "rodada": 0,
+   "ref": "analise.json"
+  },
+  {
+   "papel": "ia",
+   "tipo": "perguntas",
+   "rodada": 1,
+   "ref": "perguntas-r1.json"
+  },
+  {
+   "papel": "eu",
+   "tipo": "resposta",
+   "rodada": 1
+  },
+  {
+   "papel": "ia",
+   "tipo": "proposta",
+   "rodada": 1,
+   "ref": "proposta-1.json"
+  },
+  {
+   "papel": "eu",
+   "tipo": "texto",
+   "rodada": 1,
+   "texto": "tira o Bruno"
+  },
+  {
+   "papel": "ia",
+   "tipo": "proposta",
+   "rodada": 1,
+   "ref": "proposta-2.json"
+  }
+ ],
+ "respostas": [
+  {
+   "rodada": 1,
+   "respostas": [
+    {
+     "id": "duracao",
+     "escolhas": [
+      "10 s"
+     ]
+    },
+    {
+     "id": "uso",
+     "escolhas": [],
+     "decidaPorMim": true
+    },
+    {
+     "id": "quem_escolhe",
+     "escolhas": [],
+     "decidaPorMim": true
+    }
+   ]
+  }
+ ],
+ "propostaAtual": 2
+}

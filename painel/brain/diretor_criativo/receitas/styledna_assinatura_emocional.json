@@ -1,0 +1,150 @@
+{
+  "tipo": "emocional",
+  "fonte": "medido",
+  "n_videos": 2,
+  "videos": [
+    "REFERENCIA EMOCIONAL 01_1",
+    "REFERENCIA EMOCIONAL 02_1"
+  ],
+  "dur_total_min": 2.0,
+  "n_cortes_total": 146,
+  "deteccao": {
+    "detector": "PySceneDetect ContentDetector",
+    "threshold": 27.0,
+    "min_cena_frames": 1,
+    "filtro_strobe": {
+      "ativo": true,
+      "dur_max_frames": 2,
+      "run_min": 6,
+      "n_runs_colapsados": 0,
+      "n_cortes_removidos": 0,
+      "fonte": "filtro de detecção calibrável (não medido, não é estilo): colapsa runs >= run_min de cenas <= dur_max_frames — falso corte de strobe/flash; rajada real (runs 3-5 de 2-3f) passa intacta",
+      "calibravel": true
+    },
+    "fonte": "referência do projeto (PRD F1); min_scene_len em nível de frame por causa da rajada declarada (2-3 frames); filtro_strobe colapsa falso corte de luz pulsante; calibrável",
+    "calibravel": true
+  },
+  "drop_no_grid": {
+    "ativo": true,
+    "verificacao": {
+      "offsets_ms_por_video": {
+        "REFERENCIA EMOCIONAL 01_1": -10.1,
+        "REFERENCIA EMOCIONAL 02_1": -395.4
+      },
+      "tolerancia_ms": 40.0,
+      "nota": "drop_s é automático (sem o editor travar): offset grande pode ser drop mal detectado, não regra violada"
+    },
+    "fonte": "declarado pelo editor 09/jul (verbatim: 'o drop eu sempre corto no grid, o take do drop sempre é cortado na batida exata do drop, nunca em sincope, é um padrao meu')",
+    "calibravel": false
+  },
+  "rajada_regra": {
+    "max_frames": 3,
+    "fonte": "declarado pelo editor 09/jul (verbatim: 'rajada é sempre takes com no maximo 3 frames de duracao')",
+    "calibravel": false
+  },
+  "abertura": {
+    "ordem": [
+      "fachada_rua",
+      "drone",
+      "espaco_vazio"
+    ],
+    "fonte": "declarado pelo editor 09/jul (verbatim: 'eu geralmente abro o video com takes abertos do espaço vazio, e se tiver videos da rua com fachada, geralmente eu abro com esses takes, ou drone se tiver na gravação')",
+    "calibravel": true
+  },
+  "duracoes": {
+    "mediana_s": 0.625,
+    "media_s": 0.811,
+    "p10_s": 0.083,
+    "p90_s": 1.75,
+    "cv": 1.096,
+    "mediana_beats": 1.326,
+    "p10_beats": 0.18,
+    "p90_beats": 3.848,
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "repeticao": {
+    "run_max": 4,
+    "run_max_por_video": [
+      5,
+      3
+    ],
+    "taxa_pares_similares": 0.226,
+    "tolerancia_frac": 0.15,
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "bursts": {
+    "n": 2,
+    "taxa_por_min": 0.999,
+    "frac_em_fill": 0.0,
+    "max_frames": 3,
+    "limiar_run": 3,
+    "mediana_frames_membros": 2.0,
+    "n_takes_em_rajada": 7,
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE); critério de rajada = declarado pelo editor 09/jul (verbatim: 'rajada é sempre takes com no maximo 3 frames de duracao')",
+    "calibravel": true
+  },
+  "heroes": {
+    "n": 33,
+    "taxa_por_min": 16.486,
+    "frac_no_drop": 0.455,
+    "limiar_dur_rel": 2.0,
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "arco": {
+    "densidade_por_terco_cpm": [
+      44.97,
+      119.86,
+      53.95
+    ],
+    "densidade_por_secao_cpm": {
+      "pre_drop": 47.27,
+      "drop": 115.47,
+      "fade": 34.14
+    },
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "microtiming": {
+    "frac_no_grid": 0.205,
+    "frac_antecipado": 0.377,
+    "frac_atrasado": 0.418,
+    "offset_ms_p50": 14.1,
+    "offset_ms_abs_p50": 95.2,
+    "offset_ms_p10": -180.4,
+    "offset_ms_p90": 155.8,
+    "limiar_grid_ms": 40.0,
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "ancoragem": {
+    "frac_beat": 0.205,
+    "frac_harmonico": 0.123,
+    "frac_rapido": 0.055,
+    "frac_vacuo": 0.616,
+    "n_cortes_medidos": 146,
+    "tolerancia_ms": 40.0,
+    "camada_rapida": {
+      "janela_max_beats": 1.0,
+      "a_cada_compassos": 4,
+      "nota": "interpretação calibrável do 'só em momentos mt curtos, antes de fim de compassos longos' (não é número medido)"
+    },
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE); interpretação = declarado pelo editor 09/jul ('me referencio em elementos melódicos como acordes, leads, brass graves'; evita elementos rápidos, 'só em momentos mt curtos, antes de fim de compassos longos')",
+    "calibravel": true
+  },
+  "respiros": {
+    "n_pos_burst": 0,
+    "frac_burst_seguido": 0.0,
+    "dur_mediana_s": 0.0,
+    "limiar_dur_rel": 1.5,
+    "fonte": "medido: agregado de 2 vídeo(s) do acervo (VERSOES REDUZIDAS PARA ANALISE)",
+    "calibravel": true
+  },
+  "slowmo": {
+    "status": "nao_medido",
+    "fonte": "stub_v2",
+    "nota": "detecção por visão fica pra v2 (ver fingerprint.detectar_slowmo)"
+  }
+}

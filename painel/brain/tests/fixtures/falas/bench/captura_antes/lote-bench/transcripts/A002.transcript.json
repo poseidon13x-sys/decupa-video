@@ -1,0 +1,182 @@
+{
+ "segmentos": [
+  {
+   "start": 0.5,
+   "end": 4.16,
+   "text": "O espaço é lindo lindo e a comida também",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.5,
+     "end": 0.8,
+     "score": 0.9
+    },
+    {
+     "word": "espaço",
+     "start": 0.92,
+     "end": 1.22,
+     "score": 0.9
+    },
+    {
+     "word": "é",
+     "start": 1.34,
+     "end": 1.64,
+     "score": 0.9
+    },
+    {
+     "word": "lindo",
+     "start": 1.76,
+     "end": 2.06,
+     "score": 0.9
+    },
+    {
+     "word": "lindo",
+     "start": 2.18,
+     "end": 2.48,
+     "score": 0.9
+    },
+    {
+     "word": "e",
+     "start": 2.6,
+     "end": 2.9,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 3.02,
+     "end": 3.32,
+     "score": 0.9
+    },
+    {
+     "word": "comida",
+     "start": 3.44,
+     "end": 3.74,
+     "score": 0.9
+    },
+    {
+     "word": "também",
+     "start": 3.86,
+     "end": 4.16,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 6.4,
+   "end": 11.32,
+   "text": "eu trabalho com a logística eu trabalho com logística há dez anos",
+   "words": [
+    {
+     "word": "eu",
+     "start": 6.4,
+     "end": 6.7,
+     "score": 0.9
+    },
+    {
+     "word": "trabalho",
+     "start": 6.82,
+     "end": 7.12,
+     "score": 0.9
+    },
+    {
+     "word": "com",
+     "start": 7.24,
+     "end": 7.54,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 7.66,
+     "end": 7.96,
+     "score": 0.9
+    },
+    {
+     "word": "logística",
+     "start": 8.08,
+     "end": 8.38,
+     "score": 0.9
+    },
+    {
+     "word": "eu",
+     "start": 8.5,
+     "end": 8.8,
+     "score": 0.9
+    },
+    {
+     "word": "trabalho",
+     "start": 8.92,
+     "end": 9.22,
+     "score": 0.9
+    },
+    {
+     "word": "com",
+     "start": 9.34,
+     "end": 9.64,
+     "score": 0.9
+    },
+    {
+     "word": "logística",
+     "start": 9.76,
+     "end": 10.06,
+     "score": 0.9
+    },
+    {
+     "word": "há",
+     "start": 10.18,
+     "end": 10.48,
+     "score": 0.9
+    },
+    {
+     "word": "dez",
+     "start": 10.6,
+     "end": 10.9,
+     "score": 0.9
+    },
+    {
+     "word": "anos",
+     "start": 11.02,
+     "end": 11.32,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 15.0,
+   "end": 15.72,
+   "text": "Pode passar",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 15.0,
+     "end": 15.3,
+     "score": 0.9
+    },
+    {
+     "word": "passar",
+     "start": 15.42,
+     "end": 15.72,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 18.0,
+   "end": 18.72,
+   "text": "Tá gravando",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 18.0,
+     "end": 18.3,
+     "score": 0.9
+    },
+    {
+     "word": "gravando",
+     "start": 18.42,
+     "end": 18.72,
+     "score": 0.9
+    }
+   ]
+  }
+ ]
+}

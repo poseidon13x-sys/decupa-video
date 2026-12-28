@@ -1,0 +1,201 @@
+{
+ "segmentos": [
+  {
+   "start": 0.55,
+   "end": 4.21,
+   "text": "O espaço é lindo lindo e a comida também",
+   "words": [
+    {
+     "word": "O",
+     "start": 0.55,
+     "end": 0.85,
+     "score": 0.9
+    },
+    {
+     "word": "espaço",
+     "start": 0.97,
+     "end": 1.27,
+     "score": 0.9
+    },
+    {
+     "word": "é",
+     "start": 1.39,
+     "end": 1.69,
+     "score": 0.9
+    },
+    {
+     "word": "lindo",
+     "start": 1.81,
+     "end": 2.11,
+     "score": 0.9
+    },
+    {
+     "word": "lindo",
+     "start": 2.23,
+     "end": 2.53,
+     "score": 0.9
+    },
+    {
+     "word": "e",
+     "start": 2.65,
+     "end": 2.95,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 3.07,
+     "end": 3.37,
+     "score": 0.9
+    },
+    {
+     "word": "comida",
+     "start": 3.49,
+     "end": 3.79,
+     "score": 0.9
+    },
+    {
+     "word": "também",
+     "start": 3.91,
+     "end": 4.21,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 6.0,
+   "end": 11.37,
+   "text": "éé eu trabalho com a logística eu trabalho com logística há dez anos",
+   "words": [
+    {
+     "word": "éé",
+     "start": 6.0,
+     "end": 6.25,
+     "score": 0.5
+    },
+    {
+     "word": "eu",
+     "start": 6.45,
+     "end": 6.75,
+     "score": 0.9
+    },
+    {
+     "word": "trabalho",
+     "start": 6.87,
+     "end": 7.17,
+     "score": 0.9
+    },
+    {
+     "word": "com",
+     "start": 7.29,
+     "end": 7.59,
+     "score": 0.9
+    },
+    {
+     "word": "a",
+     "start": 7.71,
+     "end": 8.01,
+     "score": 0.9
+    },
+    {
+     "word": "logística",
+     "start": 8.13,
+     "end": 8.43,
+     "score": 0.9
+    },
+    {
+     "word": "eu",
+     "start": 8.55,
+     "end": 8.85,
+     "score": 0.9
+    },
+    {
+     "word": "trabalho",
+     "start": 8.97,
+     "end": 9.27,
+     "score": 0.9
+    },
+    {
+     "word": "com",
+     "start": 9.39,
+     "end": 9.69,
+     "score": 0.9
+    },
+    {
+     "word": "logística",
+     "start": 9.81,
+     "end": 10.11,
+     "score": 0.9
+    },
+    {
+     "word": "há",
+     "start": 10.23,
+     "end": 10.53,
+     "score": 0.9
+    },
+    {
+     "word": "dez",
+     "start": 10.65,
+     "end": 10.95,
+     "score": 0.9
+    },
+    {
+     "word": "anos",
+     "start": 11.07,
+     "end": 11.37,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 15.05,
+   "end": 15.77,
+   "text": "Pode passar",
+   "words": [
+    {
+     "word": "Pode",
+     "start": 15.05,
+     "end": 15.35,
+     "score": 0.9
+    },
+    {
+     "word": "passar",
+     "start": 15.47,
+     "end": 15.77,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 16.5,
+   "end": 16.8,
+   "text": "legal",
+   "words": [
+    {
+     "word": "legal",
+     "start": 16.5,
+     "end": 16.8,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 18.05,
+   "end": 18.77,
+   "text": "Tá gravando",
+   "words": [
+    {
+     "word": "Tá",
+     "start": 18.05,
+     "end": 18.35,
+     "score": 0.9
+    },
+    {
+     "word": "gravando",
+     "start": 18.47,
+     "end": 18.77,
+     "score": 0.9
+    }
+   ]
+  }
+ ]
+}
